@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Orders & Transactions | BizLink Malawi Admin</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page admin-dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="adminSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                <span class="brand-name">BizLink<span>Malawi</span></span>
+            </a>
+            <small>Administration</small>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">AD</div>
+
+            <div class="profile-details">
+                <h3>Administrator</h3>
+                <span>System Admin</span>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">MAIN MENU</p>
+
+            <a href="admin-dashboard.html" class="dashboard-link">
+                <span>▦</span>
+                Dashboard
+            </a>
+
+            <a href="admin-users.html" class="dashboard-link">
+                <span>♙</span>
+                User Management
+            </a>
+
+            <a href="admin-businesses.html" class="dashboard-link">
+                <span>▣</span>
+                Business Approvals
+            </a>
+
+            <a href="admin-products.html" class="dashboard-link">
+                <span>◈</span>
+                Product Listings
+            </a>
+
+            <a href="admin-services.html" class="dashboard-link">
+                <span>⚙</span>
+                Service Listings
+            </a>
+
+            <a href="admin-orders.html" class="dashboard-link active">
+                <span>▤</span>
+                Orders & Transactions
+            </a>
+
+            <p class="sidebar-heading">PLATFORM MANAGEMENT</p>
+
+            <a href="admin-reports.html" class="dashboard-link">
+                <span>⚑</span>
+                Reports & Complaints
+            </a>
+
+            <a href="admin-analytics.html" class="dashboard-link">
+                <span>▥</span>
+                Platform Analytics
+            </a>
+
+            <a href="admin-settings.html" class="dashboard-link">
+                <span>⚙</span>
+                System Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>↗</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOP BAR -->
+        <header class="dashboard-topbar">
+
+            <div class="topbar-left">
+
+                <button class="sidebar-toggle"
+                        id="adminSidebarToggle"
+                        type="button"
+                        aria-label="Toggle sidebar">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Orders & Transactions</h2>
+                    <p>Monitor marketplace orders and payments.</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="admin-profile">
+
+                    <span class="profile-avatar-small">AD</span>
+
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>System Admin</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <section class="admin-page-heading">
+
+                <div>
+
+                    <span class="section-label">PLATFORM MANAGEMENT</span>
+
+                    <h1>Orders & Transactions</h1>
+
+                    <p>
+                        Monitor customer orders, transaction records
+                        and payment activity across the platform.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="admin-stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Total Orders</span>
+                        <span class="stat-icon">▤</span>
+                    </div>
+
+                    <h2 id="adminTotalOrders">0</h2>
+
+                    <p>All marketplace orders</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Pending Orders</span>
+                        <span class="stat-icon">◷</span>
+                    </div>
+
+                    <h2 id="adminPendingOrders">0</h2>
+
+                    <p>Orders awaiting processing</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Completed Orders</span>
+                        <span class="stat-icon">✓</span>
+                    </div>
+
+                    <h2 id="adminCompletedOrders">0</h2>
+
+                    <p>Successfully completed orders</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Total Transactions</span>
+                        <span class="stat-icon">MWK</span>
+                    </div>
+
+                    <h2 id="adminTotalTransactions">0</h2>
+
+                    <p>Recorded transaction value (MWK)</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ORDER MANAGEMENT -->
+            <section class="admin-management-panel">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h2>Order Management</h2>
+
+                        <p>
+                            View and monitor orders submitted
+                            through the BizLink marketplace.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTERS -->
+                <div class="admin-user-toolbar">
+
+                    <div class="admin-user-search">
+
+                        <span>⌕</span>
+
+                        <input
+                            type="search"
+                            id="adminOrderSearch"
+                            placeholder="Search order, customer or business..."
+                            aria-label="Search orders"
+                        >
+
+                    </div>
+
+
+                    <div class="admin-user-filters">
+
+                        <select id="adminOrderStatusFilter"
+                                aria-label="Filter by order status">
+
+                            <option value="all">All Order Statuses</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Processing">Processing</option>
+                            <option value="Completed">Completed</option>
+                            <option value="Cancelled">Cancelled</option>
+
+                        </select>
+
+
+                        <select id="adminPaymentStatusFilter"
+                                aria-label="Filter by payment status">
+
+                            <option value="all">All Payment Statuses</option>
+                            <option value="Paid">Paid</option>
+                            <option value="Unpaid">Unpaid</option>
+                            <option value="Refunded">Refunded</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ORDERS TABLE -->
+                <div class="admin-table-container">
+
+                    <table class="admin-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Business</th>
+                                <th>Order Date</th>
+                                <th>Amount (MWK)</th>
+                                <th>Order Status</th>
+                                <th>Payment Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="adminOrdersManagementTable">
+
+                            <!-- Orders will be loaded here -->
+
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- EMPTY STATE -->
+                    <div class="admin-user-empty-state"
+                         id="adminOrdersEmptyState">
+
+                        <div class="empty-state-icon">▤</div>
+
+                        <h3>No orders available</h3>
+
+                        <p>
+                            There are currently no orders recorded
+                            in the system.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TABLE FOOTER -->
+                <div class="admin-table-footer">
+
+                    <p>
+                        Showing
+                        <strong id="adminOrderResults">0</strong>
+                        orders
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- TRANSACTION MANAGEMENT -->
+            <section class="admin-management-panel">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+
+                        <h2>Transaction Management</h2>
+
+                        <p>
+                            Review financial transactions recorded
+                            through the platform.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="admin-table-container">
+
+                    <table class="admin-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Transaction ID</th>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Payment Method</th>
+                                <th>Amount (MWK)</th>
+                                <th>Transaction Date</th>
+                                <th>Status</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="adminTransactionsTable">
+
+                            <!-- Transactions will be loaded here -->
+
+                        </tbody>
+
+                    </table>
+
+
+                    <div class="admin-user-empty-state"
+                         id="adminTransactionsEmptyState">
+
+                        <div class="empty-state-icon">MWK</div>
+
+                        <h3>No transactions available</h3>
+
+                        <p>
+                            Transaction records will appear here
+                            when payments are integrated.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MANAGEMENT GUIDELINES -->
+            <section class="admin-guidelines-section">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h2>Order & Payment Management Guidelines</h2>
+
+                        <p>
+                            Important considerations when monitoring
+                            marketplace transactions.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="admin-guidelines-grid">
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">▤</span>
+
+                        <h3>Monitor Orders</h3>
+
+                        <p>
+                            Track order progress and monitor
+                            order completion across the platform.
+                        </p>
+
+                    </div>
+
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">MWK</span>
+
+                        <h3>Verify Payments</h3>
+
+                        <p>
+                            Ensure payment records are verified
+                            against the payment provider.
+                        </p>
+
+                    </div>
+
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">⚑</span>
+
+                        <h3>Resolve Disputes</h3>
+
+                        <p>
+                            Investigate reported order and
+                            payment-related problems.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <p>
+                &copy; <span class="current-year"></span>
+                BizLink Malawi. All rights reserved.
+            </p>
+
+            <span>Administrator Panel</span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

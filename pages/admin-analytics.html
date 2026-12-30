@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Platform Analytics | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page admin-dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="adminSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                <span class="brand-name">BizLink</span>
+                <span class="brand-country">MALAWI</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">A</div>
+            <div>
+                <h3>Administrator</h3>
+                <p>Platform Management</p>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <a href="admin-dashboard.html" class="dashboard-link">
+                <span>▦</span>
+                Dashboard
+            </a>
+
+            <a href="admin-users.html" class="dashboard-link">
+                <span>♙</span>
+                User Management
+            </a>
+
+            <a href="admin-businesses.html" class="dashboard-link">
+                <span>▣</span>
+                Business Applications
+            </a>
+
+            <a href="admin-products.html" class="dashboard-link">
+                <span>◇</span>
+                Product Listings
+            </a>
+
+            <a href="admin-services.html" class="dashboard-link">
+                <span>⚙</span>
+                Service Listings
+            </a>
+
+            <a href="admin-orders.html" class="dashboard-link">
+                <span>▤</span>
+                Orders & Transactions
+            </a>
+
+            <a href="admin-reports.html" class="dashboard-link">
+                <span>⚑</span>
+                Reports & Complaints
+            </a>
+
+            <a href="admin-analytics.html" class="dashboard-link active">
+                <span>▥</span>
+                Platform Analytics
+            </a>
+
+            <a href="admin-settings.html" class="dashboard-link">
+                <span>⚙</span>
+                Platform Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>⌂</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <button class="sidebar-toggle" id="adminSidebarToggle">
+                ☰
+            </button>
+
+            <div class="topbar-heading">
+                <h2>Platform Analytics</h2>
+                <p>Monitor BizLink Malawi platform performance.</p>
+            </div>
+
+            <div class="topbar-actions">
+                <span class="admin-role">Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <div class="admin-page-heading">
+
+                <div>
+                    <span class="section-label">PLATFORM INSIGHTS</span>
+                    <h1>Analytics Overview</h1>
+                    <p>
+                        Understand platform activity, marketplace performance
+                        and business growth through data.
+                    </p>
+                </div>
+
+                <div class="analytics-date">
+                    <span>Reporting Period</span>
+                    <strong>All Time</strong>
+                </div>
+
+            </div>
+
+
+            <!-- ANALYTICS SUMMARY -->
+            <div class="admin-stats-grid analytics-stats-grid">
+
+                <article class="stat-card">
+                    <div class="stat-card-header">
+                        <span>Total Users</span>
+                        <span class="stat-icon">♙</span>
+                    </div>
+
+                    <h2 id="analyticsTotalUsers">0</h2>
+                    <p>Registered platform users</p>
+                </article>
+
+
+                <article class="stat-card">
+                    <div class="stat-card-header">
+                        <span>Active Businesses</span>
+                        <span class="stat-icon">▣</span>
+                    </div>
+
+                    <h2 id="analyticsTotalBusinesses">0</h2>
+                    <p>Approved business accounts</p>
+                </article>
+
+
+                <article class="stat-card">
+                    <div class="stat-card-header">
+                        <span>Product Listings</span>
+                        <span class="stat-icon">◇</span>
+                    </div>
+
+                    <h2 id="analyticsTotalProducts">0</h2>
+                    <p>Published products</p>
+                </article>
+
+
+                <article class="stat-card">
+                    <div class="stat-card-header">
+                        <span>Service Listings</span>
+                        <span class="stat-icon">⚙</span>
+                    </div>
+
+                    <h2 id="analyticsTotalServices">0</h2>
+                    <p>Published services</p>
+                </article>
+
+
+                <article class="stat-card">
+                    <div class="stat-card-header">
+                        <span>Total Orders</span>
+                        <span class="stat-icon">▤</span>
+                    </div>
+
+                    <h2 id="analyticsTotalOrders">0</h2>
+                    <p>Orders recorded</p>
+                </article>
+
+
+                <article class="stat-card">
+                    <div class="stat-card-header">
+                        <span>Total Sales</span>
+                        <span class="stat-icon">MWK</span>
+                    </div>
+
+                    <h2 id="analyticsTotalSales">MWK 0</h2>
+                    <p>Completed transactions</p>
+                </article>
+
+            </div>
+
+
+            <!-- CHARTS SECTION -->
+            <div class="analytics-chart-grid">
+
+                <!-- USER GROWTH -->
+                <section class="dashboard-panel analytics-chart-panel">
+
+                    <div class="admin-panel-heading">
+                        <div>
+                            <h3>User Growth</h3>
+                            <p>Monitor registration trends over time.</p>
+                        </div>
+
+                        <span class="analytics-chart-label">
+                            Registration Trends
+                        </span>
+                    </div>
+
+                    <div class="analytics-chart-placeholder">
+
+                        <div class="analytics-chart-icon">▥</div>
+
+                        <h4>No analytics data available</h4>
+
+                        <p>
+                            User registration data will appear here once
+                            the platform database is connected.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- MARKETPLACE ACTIVITY -->
+                <section class="dashboard-panel analytics-chart-panel">
+
+                    <div class="admin-panel-heading">
+                        <div>
+                            <h3>Marketplace Activity</h3>
+                            <p>Track products, services and orders.</p>
+                        </div>
+
+                        <span class="analytics-chart-label">
+                            Platform Activity
+                        </span>
+                    </div>
+
+                    <div class="analytics-chart-placeholder">
+
+                        <div class="analytics-chart-icon">▤</div>
+
+                        <h4>No activity data available</h4>
+
+                        <p>
+                            Marketplace activity will be displayed
+                            when real platform records become available.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- CATEGORY DISTRIBUTION -->
+                <section class="dashboard-panel analytics-chart-panel">
+
+                    <div class="admin-panel-heading">
+                        <div>
+                            <h3>Category Distribution</h3>
+                            <p>Understand activity across business categories.</p>
+                        </div>
+                    </div>
+
+                    <div class="analytics-chart-placeholder">
+
+                        <div class="analytics-chart-icon">◉</div>
+
+                        <h4>No category data available</h4>
+
+                        <p>
+                            Category distribution will appear after
+                            businesses and listings are registered.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- SALES PERFORMANCE -->
+                <section class="dashboard-panel analytics-chart-panel">
+
+                    <div class="admin-panel-heading">
+                        <div>
+                            <h3>Sales Performance</h3>
+                            <p>Monitor completed marketplace transactions.</p>
+                        </div>
+                    </div>
+
+                    <div class="analytics-chart-placeholder">
+
+                        <div class="analytics-chart-icon">MWK</div>
+
+                        <h4>No sales data available</h4>
+
+                        <p>
+                            Sales performance will be displayed once
+                            verified transaction records are available.
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- PLATFORM PERFORMANCE -->
+            <section class="dashboard-panel analytics-performance-panel">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h3>Platform Performance Indicators</h3>
+                        <p>Key indicators used to evaluate platform performance.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-indicators-grid">
+
+                    <div class="analytics-indicator">
+                        <span>Business Approval Rate</span>
+                        <strong id="businessApprovalRate">0%</strong>
+                        <p>Approved applications</p>
+                    </div>
+
+
+                    <div class="analytics-indicator">
+                        <span>Order Completion Rate</span>
+                        <strong id="orderCompletionRate">0%</strong>
+                        <p>Successfully completed orders</p>
+                    </div>
+
+
+                    <div class="analytics-indicator">
+                        <span>Published Listings</span>
+                        <strong id="publishedListings">0</strong>
+                        <p>Products and services</p>
+                    </div>
+
+
+                    <div class="analytics-indicator">
+                        <span>Active Suppliers</span>
+                        <strong id="activeSuppliers">0</strong>
+                        <p>Approved supplier accounts</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RECENT PLATFORM ACTIVITY -->
+            <section class="dashboard-panel analytics-activity-panel">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h3>Recent Platform Activity</h3>
+                        <p>Monitor important events across BizLink Malawi.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-empty-state">
+
+                    <div class="empty-state-icon">◷</div>
+
+                    <h3>No recent activity</h3>
+
+                    <p>
+                        Platform activities will appear here when
+                        users begin interacting with the system.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+                <p>
+                    &copy; <span class="current-year"></span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Customers | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="customerSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                BizLink<span>Malawi</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">BN</div>
+
+            <div>
+                <h3>Business Name</h3>
+                <p>Business Owner</p>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">BUSINESS MANAGEMENT</p>
+
+            <a href="business-dashboard.html" class="dashboard-link">
+                <span>▦</span>
+                Overview
+            </a>
+
+            <a href="business-dashboard.html#business-profile"
+               class="dashboard-link">
+                <span>▤</span>
+                Business Profile
+            </a>
+
+            <a href="business-dashboard.html#my-products"
+               class="dashboard-link">
+                <span>▣</span>
+                My Products
+            </a>
+
+            <a href="business-dashboard.html#my-services"
+               class="dashboard-link">
+                <span>⚙</span>
+                My Services
+            </a>
+
+            <a href="manage-orders.html" class="dashboard-link">
+                <span>▧</span>
+                Orders
+            </a>
+
+            <a href="manage-customers.html"
+               class="dashboard-link active">
+                <span>♙</span>
+                Customers
+            </a>
+
+            <a href="manage-enquiries.html" class="dashboard-link">
+                <span>✉</span>
+                Enquiries
+            </a>
+
+            <p class="sidebar-heading">ACCOUNT</p>
+
+            <a href="business-dashboard.html#analytics"
+               class="dashboard-link">
+                <span>▥</span>
+                Analytics
+            </a>
+
+            <a href="business-dashboard.html#settings"
+               class="dashboard-link">
+                <span>⚙</span>
+                Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>↗</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div class="dashboard-topbar-left">
+
+                <button
+                    class="sidebar-toggle"
+                    id="customerSidebarToggle"
+                    aria-label="Toggle dashboard navigation"
+                    aria-expanded="false">
+
+                    ☰
+
+                </button>
+
+                <div>
+                    <h2>Customer Management</h2>
+                    <p>Manage your business customers.</p>
+                </div>
+
+            </div>
+
+            <div class="dashboard-topbar-right">
+
+                <button class="notification-button"
+                        aria-label="Notifications">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+
+                    <div class="profile-avatar small-avatar">BN</div>
+
+                    <div>
+                        <h4>Business Name</h4>
+                        <span>Business Owner</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- PAGE INTRODUCTION -->
+            <section class="customer-page-heading">
+
+                <div>
+                    <span class="welcome-label">
+                        CUSTOMER RELATIONSHIP MANAGEMENT
+                    </span>
+
+                    <h1>Customers</h1>
+
+                    <p>
+                        View customer information, monitor purchasing
+                        activity and manage your customer relationships.
+                    </p>
+                </div>
+
+                <a href="manage-enquiries.html"
+                   class="customer-action-button">
+
+                    View Enquiries →
+
+                </a>
+
+            </section>
+
+
+            <!-- CUSTOMER STATISTICS -->
+            <section class="dashboard-stats customer-stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green-icon">♙</div>
+
+                    <div>
+                        <p>Total Customers</p>
+                        <h2 id="totalCustomers">06</h2>
+                        <span>All customer records</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue-icon">✓</div>
+
+                    <div>
+                        <p>Active Customers</p>
+                        <h2 id="activeCustomers">04</h2>
+                        <span>Recently active</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon gold-icon">▧</div>
+
+                    <div>
+                        <p>Total Purchases</p>
+                        <h2 id="totalPurchases">12</h2>
+                        <span>Recorded purchases</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple-icon">MWK</div>
+
+                    <div>
+                        <p>Customer Revenue</p>
+                        <h2 id="customerRevenue">0</h2>
+                        <span>Sample revenue figure</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CUSTOMER LIST -->
+            <section class="dashboard-panel customer-management-panel">
+
+                <div class="customer-list-heading">
+
+                    <div>
+                        <h2>Customer Directory</h2>
+
+                        <p>
+                            View and manage customers who interact
+                            with your business.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="customer-filter-bar">
+
+                    <div class="customer-search-box">
+
+                        <span>⌕</span>
+
+                        <input
+                            type="search"
+                            id="customerSearch"
+                            placeholder="Search by name, email or phone..."
+                            aria-label="Search customers">
+
+                    </div>
+
+
+                    <select id="customerStatusFilter"
+                            aria-label="Filter by customer status">
+
+                        <option value="all">All Customers</option>
+                        <option value="active">Active</option>
+                        <option value="inactive">Inactive</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- CUSTOMER TABLE -->
+                <div class="customer-table-wrapper">
+
+                    <table class="customer-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Customer</th>
+                                <th>Contact Information</th>
+                                <th>Orders</th>
+                                <th>Total Purchases</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="customerTableBody">
+
+                            <!-- CUSTOMER 1 -->
+                            <tr
+                                data-name="James Banda"
+                                data-email="james@example.com"
+                                data-phone="+265 991 000 001"
+                                data-orders="4"
+                                data-purchases="150000"
+                                data-location="Lilongwe"
+                                data-status="active">
+
+                                <td>
+                                    <div class="customer-identity">
+
+                                        <div class="customer-avatar">
+                                            JB
+                                        </div>
+
+                                        <div>
+                                            <strong>James Banda</strong>
+                                            <span>Customer ID: CUS001</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div class="customer-contact-details">
+                                        <span>james@example.com</span>
+                                        <span>+265 991 000 001</span>
+                                    </div>
+                                </td>
+
+                                <td>04</td>
+
+                                <td>MWK 150,000</td>
+
+                                <td>
+                                    <span class="customer-status active">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="customer-view-button"
+                                            data-view-customer>
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- CUSTOMER 2 -->
+                            <tr
+                                data-name="Mary Phiri"
+                                data-email="mary@example.com"
+                                data-phone="+265 992 000 002"
+                                data-orders="2"
+                                data-purchases="85000"
+                                data-location="Mzuzu"
+                                data-status="active">
+
+                                <td>
+                                    <div class="customer-identity">
+
+                                        <div class="customer-avatar">
+                                            MP
+                                        </div>
+
+                                        <div>
+                                            <strong>Mary Phiri</strong>
+                                            <span>Customer ID: CUS002</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div class="customer-contact-details">
+                                        <span>mary@example.com</span>
+                                        <span>+265 992 000 002</span>
+                                    </div>
+                                </td>
+
+                                <td>02</td>
+
+                                <td>MWK 85,000</td>
+
+                                <td>
+                                    <span class="customer-status active">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="customer-view-button"
+                                            data-view-customer>
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- CUSTOMER 3 -->
+                            <tr
+                                data-name="Peter Kamanga"
+                                data-email="peter@example.com"
+                                data-phone="+265 993 000 003"
+                                data-orders="3"
+                                data-purchases="210000"
+                                data-location="Blantyre"
+                                data-status="active">
+
+                                <td>
+                                    <div class="customer-identity">
+
+                                        <div class="customer-avatar">
+                                            PK
+                                        </div>
+
+                                        <div>
+                                            <strong>Peter Kamanga</strong>
+                                            <span>Customer ID: CUS003</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div class="customer-contact-details">
+                                        <span>peter@example.com</span>
+                                        <span>+265 993 000 003</span>
+                                    </div>
+                                </td>
+
+                                <td>03</td>
+
+                                <td>MWK 210,000</td>
+
+                                <td>
+                                    <span class="customer-status active">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="customer-view-button"
+                                            data-view-customer>
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- CUSTOMER 4 -->
+                            <tr
+                                data-name="Grace Mbewe"
+                                data-email="grace@example.com"
+                                data-phone="+265 994 000 004"
+                                data-orders="1"
+                                data-purchases="45000"
+                                data-location="Zomba"
+                                data-status="inactive">
+
+                                <td>
+                                    <div class="customer-identity">
+
+                                        <div class="customer-avatar">
+                                            GM
+                                        </div>
+
+                                        <div>
+                                            <strong>Grace Mbewe</strong>
+                                            <span>Customer ID: CUS004</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div class="customer-contact-details">
+                                        <span>grace@example.com</span>
+                                        <span>+265 994 000 004</span>
+                                    </div>
+                                </td>
+
+                                <td>01</td>
+
+                                <td>MWK 45,000</td>
+
+                                <td>
+                                    <span class="customer-status inactive">
+                                        Inactive
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="customer-view-button"
+                                            data-view-customer>
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- CUSTOMER 5 -->
+                            <tr
+                                data-name="David Chirwa"
+                                data-email="david@example.com"
+                                data-phone="+265 995 000 005"
+                                data-orders="1"
+                                data-purchases="60000"
+                                data-location="Kasungu"
+                                data-status="inactive">
+
+                                <td>
+                                    <div class="customer-identity">
+
+                                        <div class="customer-avatar">
+                                            DC
+                                        </div>
+
+                                        <div>
+                                            <strong>David Chirwa</strong>
+                                            <span>Customer ID: CUS005</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div class="customer-contact-details">
+                                        <span>david@example.com</span>
+                                        <span>+265 995 000 005</span>
+                                    </div>
+                                </td>
+
+                                <td>01</td>
+
+                                <td>MWK 60,000</td>
+
+                                <td>
+                                    <span class="customer-status inactive">
+                                        Inactive
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="customer-view-button"
+                                            data-view-customer>
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- CUSTOMER 6 -->
+                            <tr
+                                data-name="Susan Zulu"
+                                data-email="susan@example.com"
+                                data-phone="+265 996 000 006"
+                                data-orders="1"
+                                data-purchases="95000"
+                                data-location="Mangochi"
+                                data-status="active">
+
+                                <td>
+                                    <div class="customer-identity">
+
+                                        <div class="customer-avatar">
+                                            SZ
+                                        </div>
+
+                                        <div>
+                                            <strong>Susan Zulu</strong>
+                                            <span>Customer ID: CUS006</span>
+                                        </div>
+
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div class="customer-contact-details">
+                                        <span>susan@example.com</span>
+                                        <span>+265 996 000 006</span>
+                                    </div>
+                                </td>
+
+                                <td>01</td>
+
+                                <td>MWK 95,000</td>
+
+                                <td>
+                                    <span class="customer-status active">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="customer-view-button"
+                                            data-view-customer>
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- EMPTY SEARCH MESSAGE -->
+                <div class="customer-no-results"
+                     id="customerNoResults"
+                     hidden>
+
+                    <div>⌕</div>
+
+                    <h3>No customers found</h3>
+
+                    <p>
+                        Try changing your search or filter criteria.
+                    </p>
+
+                </div>
+
+                <div class="customer-table-footer">
+
+                    <p>
+                        Showing <strong id="visibleCustomerCount">6</strong>
+                        customer records
+                    </p>
+
+                    <span>Sample customer records</span>
+
+                </div>
+
+            </section>
+
+
+            <!-- CUSTOMER DETAILS MODAL -->
+            <div class="customer-modal"
+                 id="customerModal"
+                 aria-hidden="true">
+
+                <div class="customer-modal-content">
+
+                    <button class="customer-modal-close"
+                            id="closeCustomerModal"
+                            aria-label="Close customer details">
+
+                        &times;
+
+                    </button>
+
+                    <div class="customer-modal-avatar"
+                         id="modalCustomerAvatar">
+                        C
+                    </div>
+
+                    <h2 id="modalCustomerName">Customer Name</h2>
+
+                    <p class="customer-modal-subtitle">
+                        Customer Information
+                    </p>
+
+                    <div class="customer-modal-details">
+
+                        <div>
+                            <span>Email Address</span>
+                            <strong id="modalCustomerEmail">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Phone Number</span>
+                            <strong id="modalCustomerPhone">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Location</span>
+                            <strong id="modalCustomerLocation">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Total Orders</span>
+                            <strong id="modalCustomerOrders">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Total Purchases</span>
+                            <strong id="modalCustomerPurchases">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Account Status</span>
+                            <strong id="modalCustomerStatus">-</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+                <p>
+                    Connecting Malawi. Empowering Businesses.
+                </p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

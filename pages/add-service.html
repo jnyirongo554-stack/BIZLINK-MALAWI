@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Service | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="add-service-page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="container">
+
+            <a href="../index.html" class="logo">
+                BizLink<span>Malawi</span>
+            </a>
+
+            <nav class="main-navigation">
+
+                <ul class="nav-list">
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="businesses.html">Businesses</a></li>
+                    <li><a href="suppliers.html">Suppliers</a></li>
+                </ul>
+
+            </nav>
+
+            <div class="header-actions">
+                <a href="business-dashboard.html" class="btn btn-outline">
+                    Dashboard
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="add-service-hero">
+
+        <div class="container">
+
+            <span class="section-label">Service Management</span>
+
+            <h1>Advertise Your Service</h1>
+
+            <p>
+                Promote your services, reach new customers and grow
+                your business through BizLink Malawi.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="add-service-main">
+
+        <div class="container">
+
+            <div class="add-service-layout">
+
+                <!-- SERVICE FORM -->
+                <section class="service-form-container">
+
+                    <div class="form-heading">
+
+                        <h2>Service Information</h2>
+
+                        <p>
+                            Complete the information below to create
+                            your service listing.
+                        </p>
+
+                    </div>
+
+
+                    <form id="addServiceForm">
+
+                        <!-- SERVICE NAME -->
+                        <div class="form-group">
+
+                            <label for="serviceName">
+                                Service Name *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="serviceName"
+                                name="serviceName"
+                                placeholder="e.g. Professional Cleaning Services"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- CATEGORY AND SERVICE TYPE -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="serviceCategory">
+                                    Service Category *
+                                </label>
+
+                                <select
+                                    id="serviceCategory"
+                                    name="serviceCategory"
+                                    required
+                                >
+
+                                    <option value="">Select category</option>
+                                    <option value="Technology">Technology and IT</option>
+                                    <option value="Construction">Construction</option>
+                                    <option value="Transport">Transport and Logistics</option>
+                                    <option value="Cleaning">Cleaning Services</option>
+                                    <option value="Professional">Professional Services</option>
+                                    <option value="Agriculture">Agriculture</option>
+                                    <option value="Marketing">Marketing and Design</option>
+                                    <option value="Education">Education and Training</option>
+                                    <option value="Health">Health and Wellness</option>
+                                    <option value="Hospitality">Hospitality</option>
+                                    <option value="Other">Other</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="serviceType">
+                                    Service Delivery *
+                                </label>
+
+                                <select
+                                    id="serviceType"
+                                    name="serviceType"
+                                    required
+                                >
+
+                                    <option value="">Select delivery type</option>
+                                    <option value="On-site">On-site</option>
+                                    <option value="Online">Online</option>
+                                    <option value="Both">Online and On-site</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DESCRIPTION -->
+                        <div class="form-group">
+
+                            <label for="serviceDescription">
+                                Service Description *
+                            </label>
+
+                            <textarea
+                                id="serviceDescription"
+                                name="serviceDescription"
+                                rows="6"
+                                placeholder="Describe your service, what you offer and why customers should choose you..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- PRICING -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="servicePrice">
+                                    Starting Price (MWK)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="servicePrice"
+                                    name="servicePrice"
+                                    placeholder="e.g. 50000"
+                                    min="0"
+                                    step="0.01"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="pricingType">
+                                    Pricing Method *
+                                </label>
+
+                                <select
+                                    id="pricingType"
+                                    name="pricingType"
+                                    required
+                                >
+
+                                    <option value="">Select pricing method</option>
+                                    <option value="Fixed">Fixed Price</option>
+                                    <option value="Hourly">Hourly Rate</option>
+                                    <option value="Daily">Daily Rate</option>
+                                    <option value="Negotiable">Negotiable</option>
+                                    <option value="Quotation">Request a Quotation</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- LOCATION -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="serviceLocation">
+                                    Service Location *
+                                </label>
+
+                                <select
+                                    id="serviceLocation"
+                                    name="serviceLocation"
+                                    required
+                                >
+
+                                    <option value="">Select district</option>
+                                    <option value="Lilongwe">Lilongwe</option>
+                                    <option value="Blantyre">Blantyre</option>
+                                    <option value="Mzuzu">Mzuzu</option>
+                                    <option value="Zomba">Zomba</option>
+                                    <option value="Kasungu">Kasungu</option>
+                                    <option value="Mzimba">Mzimba</option>
+                                    <option value="Salima">Salima</option>
+                                    <option value="Dedza">Dedza</option>
+                                    <option value="Ntcheu">Ntcheu</option>
+                                    <option value="Mangochi">Mangochi</option>
+                                    <option value="Other">Other</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="serviceAvailability">
+                                    Availability *
+                                </label>
+
+                                <select
+                                    id="serviceAvailability"
+                                    name="serviceAvailability"
+                                    required
+                                >
+
+                                    <option value="">Select availability</option>
+                                    <option value="Available">Available</option>
+                                    <option value="Limited">Limited Availability</option>
+                                    <option value="By Appointment">By Appointment</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- CONTACT -->
+                        <div class="form-group">
+
+                            <label for="serviceContact">
+                                Contact Number *
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="serviceContact"
+                                name="serviceContact"
+                                placeholder="e.g. 0991234567"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- SERVICE IMAGE -->
+                        <div class="form-group">
+
+                            <label for="serviceImage">
+                                Service Image
+                            </label>
+
+                            <div class="service-image-upload">
+
+                                <input
+                                    type="file"
+                                    id="serviceImage"
+                                    name="serviceImage"
+                                    accept="image/*"
+                                >
+
+                                <p>Upload an image representing your service.</p>
+
+                                <small>
+                                    Supported formats: JPG, PNG and WEBP.
+                                    Maximum size: 5MB.
+                                </small>
+
+                            </div>
+
+
+                            <div class="service-image-preview">
+
+                                <img
+                                    src=""
+                                    id="serviceImagePreview"
+                                    alt="Service image preview"
+                                    hidden
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- AGREEMENT -->
+                        <div class="service-form-checkbox">
+
+                            <input
+                                type="checkbox"
+                                id="serviceAgreement"
+                                required
+                            >
+
+                            <label for="serviceAgreement">
+                                I confirm that the service information
+                                provided is accurate.
+                            </label>
+
+                        </div>
+
+
+                        <!-- FEEDBACK -->
+                        <div
+                            id="addServiceMessage"
+                            class="form-message"
+                            role="status"
+                            aria-live="polite"
+                        ></div>
+
+
+                        <!-- BUTTONS -->
+                        <div class="service-form-actions">
+
+                            <a
+                                href="business-dashboard.html"
+                                class="btn btn-outline"
+                            >
+                                Cancel
+                            </a>
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary"
+                            >
+                                Publish Service
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- SIDEBAR -->
+                <aside class="service-guidelines">
+
+                    <div class="service-guideline-card">
+
+                        <div class="service-guideline-icon">
+                            ✦
+                        </div>
+
+                        <h3>Listing Guidelines</h3>
+
+                        <ul>
+
+                            <li>Choose an appropriate service category.</li>
+
+                            <li>Write a clear service description.</li>
+
+                            <li>Provide accurate pricing information.</li>
+
+                            <li>Use a professional service image.</li>
+
+                            <li>Provide a valid contact number.</li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <div class="service-guideline-card service-guideline-highlight">
+
+                        <h3>Grow Your Business</h3>
+
+                        <p>
+                            Make your services visible to individuals,
+                            businesses and organisations looking for
+                            professional service providers.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="logo">
+                    BizLink<span>Malawi</span>
+                </a>
+
+                <p>
+                    Connecting businesses, customers and suppliers
+                    across Malawi.
+                </p>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

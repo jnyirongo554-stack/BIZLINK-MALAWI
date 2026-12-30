@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Service Listings | BizLink Malawi Admin</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page admin-dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="adminSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                <span class="brand-name">BizLink<span>Malawi</span></span>
+            </a>
+            <small>Administration</small>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">AD</div>
+
+            <div class="profile-details">
+                <h3>Administrator</h3>
+                <span>System Admin</span>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">MAIN MENU</p>
+
+            <a href="admin-dashboard.html" class="dashboard-link">
+                <span>▦</span>
+                Dashboard
+            </a>
+
+            <a href="admin-users.html" class="dashboard-link">
+                <span>♙</span>
+                User Management
+            </a>
+
+            <a href="admin-businesses.html" class="dashboard-link">
+                <span>▣</span>
+                Business Approvals
+            </a>
+
+            <a href="admin-products.html" class="dashboard-link">
+                <span>◈</span>
+                Product Listings
+            </a>
+
+            <a href="admin-services.html" class="dashboard-link active">
+                <span>⚙</span>
+                Service Listings
+            </a>
+
+            <a href="admin-orders.html" class="dashboard-link">
+                <span>▤</span>
+                Orders & Transactions
+            </a>
+
+            <p class="sidebar-heading">PLATFORM MANAGEMENT</p>
+
+            <a href="admin-reports.html" class="dashboard-link">
+                <span>⚑</span>
+                Reports & Complaints
+            </a>
+
+            <a href="admin-analytics.html" class="dashboard-link">
+                <span>▥</span>
+                Platform Analytics
+            </a>
+
+            <a href="admin-settings.html" class="dashboard-link">
+                <span>⚙</span>
+                System Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>↗</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOP BAR -->
+        <header class="dashboard-topbar">
+
+            <div class="topbar-left">
+
+                <button class="sidebar-toggle"
+                        id="adminSidebarToggle"
+                        type="button"
+                        aria-label="Toggle sidebar">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Service Listings</h2>
+                    <p>Manage services published on BizLink Malawi.</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+                <div class="admin-profile">
+                    <span class="profile-avatar-small">AD</span>
+
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>System Admin</small>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <section class="admin-page-heading">
+
+                <div>
+                    <span class="section-label">PLATFORM MANAGEMENT</span>
+
+                    <h1>Service Listings</h1>
+
+                    <p>
+                        Review, monitor and manage services submitted
+                        by businesses and service providers.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="admin-stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-card-top">
+                        <span>Total Services</span>
+                        <span class="stat-icon">⚙</span>
+                    </div>
+
+                    <h2 id="adminTotalServices">0</h2>
+
+                    <p>All submitted services</p>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-card-top">
+                        <span>Pending Review</span>
+                        <span class="stat-icon">◷</span>
+                    </div>
+
+                    <h2 id="adminPendingServices">0</h2>
+
+                    <p>Awaiting administrator review</p>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-card-top">
+                        <span>Published Services</span>
+                        <span class="stat-icon">✓</span>
+                    </div>
+
+                    <h2 id="adminPublishedServices">0</h2>
+
+                    <p>Currently available services</p>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-card-top">
+                        <span>Removed Services</span>
+                        <span class="stat-icon">⊘</span>
+                    </div>
+
+                    <h2 id="adminRemovedServices">0</h2>
+
+                    <p>Services removed from listings</p>
+                </div>
+
+            </section>
+
+
+            <!-- SERVICE MANAGEMENT -->
+            <section class="admin-management-panel">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h2>Manage Services</h2>
+
+                        <p>
+                            View and manage services submitted
+                            to the BizLink marketplace.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTERS -->
+                <div class="admin-user-toolbar">
+
+                    <div class="admin-user-search">
+
+                        <span>⌕</span>
+
+                        <input
+                            type="search"
+                            id="adminServiceSearch"
+                            placeholder="Search by service or provider..."
+                            aria-label="Search services"
+                        >
+
+                    </div>
+
+
+                    <div class="admin-user-filters">
+
+                        <select id="adminServiceCategoryFilter"
+                                aria-label="Filter by service category">
+
+                            <option value="all">All Categories</option>
+                            <option value="IT & Technology">IT & Technology</option>
+                            <option value="Construction">Construction</option>
+                            <option value="Transport & Logistics">Transport & Logistics</option>
+                            <option value="Professional Services">Professional Services</option>
+                            <option value="Cleaning">Cleaning</option>
+                            <option value="Marketing & Design">Marketing & Design</option>
+                            <option value="Agriculture">Agriculture</option>
+                            <option value="Education">Education</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+
+                        <select id="adminServiceStatusFilter"
+                                aria-label="Filter by service status">
+
+                            <option value="all">All Statuses</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Published">Published</option>
+                            <option value="Removed">Removed</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICES TABLE -->
+                <div class="admin-table-container">
+
+                    <table class="admin-table">
+
+                        <thead>
+                            <tr>
+                                <th>Service</th>
+                                <th>Provider</th>
+                                <th>Category</th>
+                                <th>Location</th>
+                                <th>Price</th>
+                                <th>Date Submitted</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminServicesTable">
+
+                            <!-- Service records will be loaded here -->
+
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- EMPTY STATE -->
+                    <div class="admin-user-empty-state"
+                         id="adminServicesEmptyState">
+
+                        <div class="empty-state-icon">⚙</div>
+
+                        <h3>No services available</h3>
+
+                        <p>
+                            There are currently no service listings
+                            available in the system.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TABLE FOOTER -->
+                <div class="admin-table-footer">
+
+                    <p>
+                        Showing
+                        <strong id="adminServiceResults">0</strong>
+                        services
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- MANAGEMENT GUIDELINES -->
+            <section class="admin-guidelines-section">
+
+                <div class="admin-panel-heading">
+                    <div>
+                        <h2>Service Management Guidelines</h2>
+
+                        <p>
+                            Important considerations when managing
+                            service listings.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="admin-guidelines-grid">
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">✓</span>
+
+                        <h3>Review Submissions</h3>
+
+                        <p>
+                            Check service information before
+                            approving listings for publication.
+                        </p>
+
+                    </div>
+
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">⌕</span>
+
+                        <h3>Verify Information</h3>
+
+                        <p>
+                            Ensure service descriptions, provider
+                            details and contact information are accurate.
+                        </p>
+
+                    </div>
+
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">⚑</span>
+
+                        <h3>Monitor Listings</h3>
+
+                        <p>
+                            Monitor published services and respond
+                            to reported or inappropriate content.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <p>
+                &copy; <span class="current-year"></span>
+                BizLink Malawi. All rights reserved.
+            </p>
+
+            <span>Administrator Panel</span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

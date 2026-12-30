@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports & Complaints | BizLink Malawi Admin</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page admin-dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="adminSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                <span class="brand-name">BizLink<span>Malawi</span></span>
+            </a>
+            <small>Administration</small>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">AD</div>
+
+            <div class="profile-details">
+                <h3>Administrator</h3>
+                <span>System Admin</span>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">MAIN MENU</p>
+
+            <a href="admin-dashboard.html" class="dashboard-link">
+                <span>▦</span>
+                Dashboard
+            </a>
+
+            <a href="admin-users.html" class="dashboard-link">
+                <span>♙</span>
+                User Management
+            </a>
+
+            <a href="admin-businesses.html" class="dashboard-link">
+                <span>▣</span>
+                Business Approvals
+            </a>
+
+            <a href="admin-products.html" class="dashboard-link">
+                <span>◈</span>
+                Product Listings
+            </a>
+
+            <a href="admin-services.html" class="dashboard-link">
+                <span>⚙</span>
+                Service Listings
+            </a>
+
+            <a href="admin-orders.html" class="dashboard-link">
+                <span>▤</span>
+                Orders & Transactions
+            </a>
+
+            <p class="sidebar-heading">PLATFORM MANAGEMENT</p>
+
+            <a href="admin-reports.html" class="dashboard-link active">
+                <span>⚑</span>
+                Reports & Complaints
+            </a>
+
+            <a href="admin-analytics.html" class="dashboard-link">
+                <span>▥</span>
+                Platform Analytics
+            </a>
+
+            <a href="admin-settings.html" class="dashboard-link">
+                <span>⚙</span>
+                System Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>↗</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOP BAR -->
+        <header class="dashboard-topbar">
+
+            <div class="topbar-left">
+
+                <button class="sidebar-toggle"
+                        id="adminSidebarToggle"
+                        type="button"
+                        aria-label="Toggle sidebar">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Reports & Complaints</h2>
+                    <p>Monitor and manage platform reports.</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="admin-profile">
+                    <span class="profile-avatar-small">AD</span>
+
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>System Admin</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <section class="admin-page-heading">
+
+                <div>
+
+                    <span class="section-label">PLATFORM MANAGEMENT</span>
+
+                    <h1>Reports & Complaints</h1>
+
+                    <p>
+                        Review reports submitted by users and
+                        manage complaints involving businesses,
+                        products and services.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="admin-stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Total Reports</span>
+                        <span class="stat-icon">⚑</span>
+                    </div>
+
+                    <h2 id="adminTotalReports">0</h2>
+
+                    <p>All submitted reports</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Pending Reports</span>
+                        <span class="stat-icon">◷</span>
+                    </div>
+
+                    <h2 id="adminPendingReports">0</h2>
+
+                    <p>Awaiting review</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Under Investigation</span>
+                        <span class="stat-icon">⌕</span>
+                    </div>
+
+                    <h2 id="adminInvestigatingReports">0</h2>
+
+                    <p>Currently being investigated</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+                        <span>Resolved Reports</span>
+                        <span class="stat-icon">✓</span>
+                    </div>
+
+                    <h2 id="adminResolvedReports">0</h2>
+
+                    <p>Successfully resolved</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- REPORT MANAGEMENT -->
+            <section class="admin-management-panel">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+
+                        <h2>Manage Reports</h2>
+
+                        <p>
+                            Review complaints and reports submitted
+                            by BizLink Malawi users.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTERS -->
+                <div class="admin-user-toolbar">
+
+                    <div class="admin-user-search">
+
+                        <span>⌕</span>
+
+                        <input
+                            type="search"
+                            id="adminReportSearch"
+                            placeholder="Search report, reporter or reference..."
+                            aria-label="Search reports"
+                        >
+
+                    </div>
+
+
+                    <div class="admin-user-filters">
+
+                        <select id="adminReportTypeFilter"
+                                aria-label="Filter by report type">
+
+                            <option value="all">All Report Types</option>
+                            <option value="Business">Business</option>
+                            <option value="Product">Product</option>
+                            <option value="Service">Service</option>
+                            <option value="User">User</option>
+                            <option value="Order">Order</option>
+                            <option value="Payment">Payment</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+
+                        <select id="adminReportStatusFilter"
+                                aria-label="Filter by report status">
+
+                            <option value="all">All Statuses</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Investigating">Investigating</option>
+                            <option value="Resolved">Resolved</option>
+                            <option value="Dismissed">Dismissed</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REPORTS TABLE -->
+                <div class="admin-table-container">
+
+                    <table class="admin-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Reference</th>
+                                <th>Reporter</th>
+                                <th>Report Type</th>
+                                <th>Subject</th>
+                                <th>Date Submitted</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="adminReportsTable">
+
+                            <!-- Reports will be loaded here -->
+
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- EMPTY STATE -->
+                    <div class="admin-user-empty-state"
+                         id="adminReportsEmptyState">
+
+                        <div class="empty-state-icon">⚑</div>
+
+                        <h3>No reports available</h3>
+
+                        <p>
+                            There are currently no reports or complaints
+                            recorded in the system.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TABLE FOOTER -->
+                <div class="admin-table-footer">
+
+                    <p>
+                        Showing
+                        <strong id="adminReportResults">0</strong>
+                        reports
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- REPORT HANDLING GUIDELINES -->
+            <section class="admin-guidelines-section">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+
+                        <h2>Report Management Guidelines</h2>
+
+                        <p>
+                            Recommended procedures for handling
+                            platform complaints.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="admin-guidelines-grid">
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">⌕</span>
+
+                        <h3>Review Reports</h3>
+
+                        <p>
+                            Examine submitted complaints and
+                            understand the issue before taking action.
+                        </p>
+
+                    </div>
+
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">⚑</span>
+
+                        <h3>Investigate Issues</h3>
+
+                        <p>
+                            Investigate reported misconduct,
+                            misleading listings and platform abuse.
+                        </p>
+
+                    </div>
+
+
+                    <div class="admin-guideline-card">
+
+                        <span class="guideline-icon">✓</span>
+
+                        <h3>Resolve Complaints</h3>
+
+                        <p>
+                            Record decisions and communicate
+                            appropriate outcomes to affected users.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <p>
+                &copy; <span class="current-year"></span>
+                BizLink Malawi. All rights reserved.
+            </p>
+
+            <span>Administrator Panel</span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

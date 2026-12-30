@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Orders | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="ordersSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                BizLink<span>Malawi</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">BN</div>
+
+            <div>
+                <h3>Business Name</h3>
+                <p>Business Owner</p>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">BUSINESS MANAGEMENT</p>
+
+            <a href="business-dashboard.html" class="dashboard-link">
+                <span>▦</span>
+                Overview
+            </a>
+
+            <a href="business-dashboard.html#business-profile"
+               class="dashboard-link">
+                <span>▤</span>
+                Business Profile
+            </a>
+
+            <a href="business-dashboard.html#my-products"
+               class="dashboard-link">
+                <span>▣</span>
+                My Products
+            </a>
+
+            <a href="business-dashboard.html#my-services"
+               class="dashboard-link">
+                <span>⚙</span>
+                My Services
+            </a>
+
+            <a href="manage-orders.html"
+               class="dashboard-link active">
+                <span>▧</span>
+                Orders
+            </a>
+
+            <a href="business-dashboard.html#customers"
+               class="dashboard-link">
+                <span>♙</span>
+                Customers
+            </a>
+
+            <a href="business-dashboard.html#enquiries"
+               class="dashboard-link">
+                <span>✉</span>
+                Enquiries
+            </a>
+
+            <p class="sidebar-heading">ACCOUNT</p>
+
+            <a href="business-dashboard.html#analytics"
+               class="dashboard-link">
+                <span>▥</span>
+                Analytics
+            </a>
+
+            <a href="business-dashboard.html#settings"
+               class="dashboard-link">
+                <span>⚙</span>
+                Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>↗</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div class="dashboard-topbar-left">
+
+                <button
+                    class="sidebar-toggle"
+                    id="ordersSidebarToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                    ☰
+
+                </button>
+
+                <div>
+                    <h2>Manage Orders</h2>
+                    <p>Monitor and manage customer purchases.</p>
+                </div>
+
+            </div>
+
+            <div class="dashboard-topbar-right">
+
+                <button class="notification-button"
+                        aria-label="Notifications">
+
+                    ♧
+                    <span class="notification-dot"></span>
+
+                </button>
+
+                <div class="topbar-user">
+
+                    <div class="profile-avatar small-avatar">BN</div>
+
+                    <div>
+                        <h4>Business Name</h4>
+                        <span>Business Owner</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- PAGE INTRODUCTION -->
+            <section class="orders-page-heading">
+
+                <div>
+                    <span class="welcome-label">ORDER MANAGEMENT</span>
+
+                    <h1>Customer Orders</h1>
+
+                    <p>
+                        View incoming orders, monitor payments and
+                        manage the fulfilment process.
+                    </p>
+                </div>
+
+                <a href="business-dashboard.html"
+                   class="orders-back-button">
+
+                    ← Back to Dashboard
+
+                </a>
+
+            </section>
+
+
+            <!-- ORDER STATISTICS -->
+            <section class="dashboard-stats orders-statistics">
+
+                <div class="stat-card">
+                    <div class="stat-icon green-icon">▧</div>
+
+                    <div>
+                        <p>Total Orders</p>
+                        <h2 id="totalOrders">06</h2>
+                        <span>All customer orders</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon gold-icon">◷</div>
+
+                    <div>
+                        <p>Pending Orders</p>
+                        <h2 id="pendingOrders">02</h2>
+                        <span>Awaiting processing</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue-icon">↻</div>
+
+                    <div>
+                        <p>Processing</p>
+                        <h2 id="processingOrders">02</h2>
+                        <span>Currently being handled</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple-icon">✓</div>
+
+                    <div>
+                        <p>Completed</p>
+                        <h2 id="completedOrders">02</h2>
+                        <span>Successfully fulfilled</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- ORDER MANAGEMENT PANEL -->
+            <section class="dashboard-panel orders-management-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>All Orders</h2>
+                        <p>Review and manage your customer orders.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTERS -->
+                <div class="orders-toolbar">
+
+                    <div class="orders-search">
+
+                        <span>⌕</span>
+
+                        <input
+                            type="search"
+                            id="orderSearch"
+                            placeholder="Search order ID or customer..."
+                        >
+
+                    </div>
+
+
+                    <select id="orderStatusFilter"
+                            aria-label="Filter by order status">
+
+                        <option value="all">All Order Statuses</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Processing">Processing</option>
+                        <option value="Completed">Completed</option>
+                        <option value="Cancelled">Cancelled</option>
+
+                    </select>
+
+
+                    <select id="paymentStatusFilter"
+                            aria-label="Filter by payment status">
+
+                        <option value="all">All Payments</option>
+                        <option value="Paid">Paid</option>
+                        <option value="Unpaid">Unpaid</option>
+                        <option value="Refunded">Refunded</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ORDERS TABLE -->
+                <div class="orders-table-wrapper">
+
+                    <table class="orders-table">
+
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Order Date</th>
+                                <th>Amount</th>
+                                <th>Payment</th>
+                                <th>Order Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="ordersTableBody">
+
+                            <tr data-status="Pending"
+                                data-payment="Paid">
+
+                                <td>#BL-1001</td>
+
+                                <td>
+                                    <div class="order-customer">
+                                        <div class="customer-avatar">JM</div>
+                                        <span>John Banda</span>
+                                    </div>
+                                </td>
+
+                                <td>20 Dec 2026</td>
+
+                                <td>MWK 85,000</td>
+
+                                <td>
+                                    <span class="payment-badge paid">
+                                        Paid
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <span class="order-status pending">
+                                        Pending
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="order-action-button"
+                                            data-order="BL-1001">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-status="Processing"
+                                data-payment="Paid">
+
+                                <td>#BL-1002</td>
+
+                                <td>
+                                    <div class="order-customer">
+                                        <div class="customer-avatar">MT</div>
+                                        <span>Mary Tembo</span>
+                                    </div>
+                                </td>
+
+                                <td>21 Dec 2026</td>
+
+                                <td>MWK 120,000</td>
+
+                                <td>
+                                    <span class="payment-badge paid">
+                                        Paid
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <span class="order-status processing">
+                                        Processing
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="order-action-button"
+                                            data-order="BL-1002">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-status="Completed"
+                                data-payment="Paid">
+
+                                <td>#BL-1003</td>
+
+                                <td>
+                                    <div class="order-customer">
+                                        <div class="customer-avatar">PK</div>
+                                        <span>Peter Kamanga</span>
+                                    </div>
+                                </td>
+
+                                <td>21 Dec 2026</td>
+
+                                <td>MWK 45,000</td>
+
+                                <td>
+                                    <span class="payment-badge paid">
+                                        Paid
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <span class="order-status completed">
+                                        Completed
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="order-action-button"
+                                            data-order="BL-1003">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-status="Pending"
+                                data-payment="Unpaid">
+
+                                <td>#BL-1004</td>
+
+                                <td>
+                                    <div class="order-customer">
+                                        <div class="customer-avatar">CN</div>
+                                        <span>Chisomo Nkhoma</span>
+                                    </div>
+                                </td>
+
+                                <td>22 Dec 2026</td>
+
+                                <td>MWK 65,000</td>
+
+                                <td>
+                                    <span class="payment-badge unpaid">
+                                        Unpaid
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <span class="order-status pending">
+                                        Pending
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="order-action-button"
+                                            data-order="BL-1004">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-status="Processing"
+                                data-payment="Paid">
+
+                                <td>#BL-1005</td>
+
+                                <td>
+                                    <div class="order-customer">
+                                        <div class="customer-avatar">GM</div>
+                                        <span>Grace Mbewe</span>
+                                    </div>
+                                </td>
+
+                                <td>23 Dec 2026</td>
+
+                                <td>MWK 95,000</td>
+
+                                <td>
+                                    <span class="payment-badge paid">
+                                        Paid
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <span class="order-status processing">
+                                        Processing
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="order-action-button"
+                                            data-order="BL-1005">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <tr data-status="Completed"
+                                data-payment="Paid">
+
+                                <td>#BL-1006</td>
+
+                                <td>
+                                    <div class="order-customer">
+                                        <div class="customer-avatar">TN</div>
+                                        <span>Thomas Ngwira</span>
+                                    </div>
+                                </td>
+
+                                <td>23 Dec 2026</td>
+
+                                <td>MWK 150,000</td>
+
+                                <td>
+                                    <span class="payment-badge paid">
+                                        Paid
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <span class="order-status completed">
+                                        Completed
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="order-action-button"
+                                            data-order="BL-1006">
+                                        View
+                                    </button>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                    <div class="orders-empty-message"
+                         id="ordersEmptyMessage"
+                         hidden>
+
+                        <h3>No orders found</h3>
+
+                        <p>
+                            Try changing your search or filter options.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ORDER INFORMATION -->
+            <section class="dashboard-panel order-information-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Order Management Guide</h2>
+                        <p>Understand the order fulfilment process.</p>
+                    </div>
+
+                </div>
+
+                <div class="order-guide-grid">
+
+                    <div class="order-guide-card">
+                        <span>01</span>
+                        <h3>Pending</h3>
+                        <p>
+                            A new order has been received and is awaiting
+                            business confirmation.
+                        </p>
+                    </div>
+
+                    <div class="order-guide-card">
+                        <span>02</span>
+                        <h3>Processing</h3>
+                        <p>
+                            The business has accepted the order and is
+                            preparing it for fulfilment.
+                        </p>
+                    </div>
+
+                    <div class="order-guide-card">
+                        <span>03</span>
+                        <h3>Completed</h3>
+                        <p>
+                            The order has been fulfilled and confirmed
+                            as completed.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+                <p>
+                    Connecting Malawi. Empowering Businesses.
+                </p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- ORDER DETAILS MODAL -->
+<div class="order-modal" id="orderModal" aria-hidden="true">
+
+    <div class="order-modal-content">
+
+        <button class="order-modal-close"
+                id="closeOrderModal"
+                aria-label="Close order details">
+
+            &times;
+
+        </button>
+
+        <h2>Order Details</h2>
+
+        <p id="modalOrderNumber" class="modal-order-number"></p>
+
+        <div class="order-detail-list">
+
+            <div>
+                <span>Customer</span>
+                <strong id="modalCustomer"></strong>
+            </div>
+
+            <div>
+                <span>Order Amount</span>
+                <strong id="modalAmount"></strong>
+            </div>
+
+            <div>
+                <span>Payment Status</span>
+                <strong id="modalPayment"></strong>
+            </div>
+
+            <div>
+                <span>Current Order Status</span>
+                <strong id="modalStatus"></strong>
+            </div>
+
+        </div>
+
+        <label for="updateOrderStatus">
+            Update Order Status
+        </label>
+
+        <select id="updateOrderStatus">
+
+            <option value="Pending">Pending</option>
+            <option value="Processing">Processing</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+
+        </select>
+
+        <button id="saveOrderStatus"
+                class="save-order-button">
+
+            Update Order
+
+        </button>
+
+        <p id="orderUpdateMessage"
+           class="order-update-message"
+           aria-live="polite">
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>

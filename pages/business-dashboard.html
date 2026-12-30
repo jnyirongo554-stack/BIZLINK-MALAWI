@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Business Dashboard | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="businessSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                BizLink<span>Malawi</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">BN</div>
+
+            <div>
+                <h3>Business Name</h3>
+                <p>Business Owner</p>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">BUSINESS MANAGEMENT</p>
+
+            <a href="business-dashboard.html" class="dashboard-link active">
+                <span>▦</span>
+                Overview
+            </a>
+
+            <a href="#business-profile" class="dashboard-link">
+                <span>▤</span>
+                Business Profile
+            </a>
+
+            <a href="#my-products" class="dashboard-link">
+                <span>▣</span>
+                My Products
+            </a>
+
+            <a href="#my-services" class="dashboard-link">
+                <span>⚙</span>
+                My Services
+            </a>
+
+            <a href="manage-orders.html" class="dashboard-link">
+                <span>▧</span>
+                Orders
+            </a>
+
+            <a href="manage-customers.html" class="dashboard-link">
+                <span>♙</span>
+                Customers
+            </a>
+
+            <a href="manage-enquiries.html" class="dashboard-link">
+                <span>✉</span>
+                Enquiries
+            </a>
+
+            <p class="sidebar-heading">ACCOUNT</p>
+
+            <a href="#analytics" class="dashboard-link">
+                <span>▥</span>
+                Analytics
+            </a>
+
+            <a href="#settings" class="dashboard-link">
+                <span>⚙</span>
+                Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>↗</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div class="dashboard-topbar-left">
+
+                <button
+                    class="sidebar-toggle"
+                    id="businessSidebarToggle"
+                    aria-label="Toggle dashboard navigation"
+                    aria-expanded="false">
+
+                    ☰
+
+                </button>
+
+                <div>
+                    <h2>Business Dashboard</h2>
+                    <p>Manage and grow your business on BizLink.</p>
+                </div>
+
+            </div>
+
+            <div class="dashboard-topbar-right">
+
+                <button class="notification-button"
+                        aria-label="Notifications">
+
+                    ♧
+                    <span class="notification-dot"></span>
+
+                </button>
+
+                <div class="topbar-user">
+
+                    <div class="profile-avatar small-avatar">BN</div>
+
+                    <div>
+                        <h4>Business Name</h4>
+                        <span>Business Owner</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- WELCOME -->
+            <section class="dashboard-welcome">
+
+                <div>
+
+                    <span class="welcome-label">
+                        BUSINESS MANAGEMENT
+                    </span>
+
+                    <h1>Welcome, Business Owner!</h1>
+
+                    <p>
+                        Manage your business presence, showcase your products,
+                        connect with customers and grow your operations
+                        through BizLink Malawi.
+                    </p>
+
+                    <a href="#my-products"
+                       class="dashboard-primary-button">
+
+                        Manage Products →
+
+                    </a>
+
+                </div>
+
+                <div class="welcome-decoration">
+                    <span>BL</span>
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="dashboard-stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green-icon">▣</div>
+
+                    <div>
+                        <p>Products Listed</p>
+                        <h2>00</h2>
+                        <span>Total published products</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon gold-icon">⚙</div>
+
+                    <div>
+                        <p>Services Listed</p>
+                        <h2>00</h2>
+                        <span>Available services</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue-icon">▧</div>
+
+                    <div>
+                        <p>Total Orders</p>
+                        <h2>00</h2>
+                        <span>Customer orders</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple-icon">♙</div>
+
+                    <div>
+                        <p>Customer Enquiries</p>
+                        <h2>00</h2>
+                        <span>Incoming enquiries</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACTIONS -->
+            <section class="dashboard-section">
+
+                <div class="dashboard-section-heading">
+
+                    <div>
+                        <h2>Quick Actions</h2>
+                        <p>Manage your business activities.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="quick-actions-grid">
+
+                    <a href="add-product.html"
+                       class="quick-action-card">
+
+                        <span class="quick-action-icon">＋</span>
+
+                        <h3>Add Product</h3>
+
+                        <p>
+                            List a new product in the marketplace.
+                        </p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="add-service.html"
+                       class="quick-action-card">
+
+                        <span class="quick-action-icon">⚙</span>
+
+                        <h3>Add Service</h3>
+
+                        <p>
+                            Showcase your business services.
+                        </p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="edit-business-profile.html"
+                       class="quick-action-card">
+
+                        <span class="quick-action-icon">▤</span>
+
+                        <h3>Edit Business Profile</h3>
+
+                        <p>
+                            Update your business information.
+                        </p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="manage-orders.html"
+                       class="quick-action-card">
+
+                        <span class="quick-action-icon">▧</span>
+
+                        <h3>Manage Orders</h3>
+
+                        <p>
+                            View and manage customer orders.
+                        </p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="manage-enquiries.html"
+                       class="quick-action-card">
+
+                        <span class="quick-action-icon">✉</span>
+
+                        <h3>Manage Enquiries</h3>
+
+                        <p>
+                            Read and respond to customer messages.
+                        </p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="manage-customers.html"
+                       class="quick-action-card">
+
+                        <span class="quick-action-icon">♙</span>
+
+                        <h3>Manage Customers</h3>
+
+                        <p>
+                            View customer information and activity.
+                        </p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- BUSINESS PROFILE -->
+            <section
+                class="dashboard-panel business-profile-panel"
+                id="business-profile">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Business Profile</h2>
+                        <p>Your public business information.</p>
+                    </div>
+
+                    <a href="edit-business-profile.html"
+                       class="edit-profile-button">
+
+                        Edit Profile
+
+                    </a>
+
+                </div>
+
+
+                <div class="business-profile-content">
+
+                    <div class="business-profile-logo">
+                        BN
+                    </div>
+
+                    <div class="business-profile-details">
+
+                        <h3>Your Business Name</h3>
+
+                        <p>Business category not selected</p>
+
+                        <div class="business-profile-meta">
+
+                            <span>📍 Location not provided</span>
+
+                            <span>✉ Email not provided</span>
+
+                            <span>☎ Phone not provided</span>
+
+                        </div>
+
+                        <div class="business-verification-status">
+
+                            <span class="business-status">
+                                Profile not completed
+                            </span>
+
+                            <span class="verification-status-pending">
+                                ● Not Verified
+                            </span>
+
+                        </div>
+
+                        <div class="business-profile-actions">
+
+                            <a href="edit-business-profile.html"
+                               class="edit-profile-button">
+
+                                Complete Profile
+
+                            </a>
+
+                            <a href="business-verification.html"
+                               class="verify-business-button">
+
+                                Verify Business →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PRODUCTS -->
+            <section
+                class="dashboard-panel business-table-panel"
+                id="my-products">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>My Products</h2>
+                        <p>Products listed by your business.</p>
+                    </div>
+
+                    <a href="add-product.html"
+                       class="edit-profile-button">
+
+                        + Add Product
+
+                    </a>
+
+                </div>
+
+                <div class="business-empty-state">
+
+                    <div class="empty-state-icon">▣</div>
+
+                    <h3>No products listed</h3>
+
+                    <p>
+                        Your published products will appear here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- SERVICES -->
+            <section
+                class="dashboard-panel business-table-panel"
+                id="my-services">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>My Services</h2>
+                        <p>Services offered by your business.</p>
+                    </div>
+
+                    <a href="add-service.html"
+                       class="edit-profile-button">
+
+                        + Add Service
+
+                    </a>
+
+                </div>
+
+                <div class="business-empty-state">
+
+                    <div class="empty-state-icon">⚙</div>
+
+                    <h3>No services listed</h3>
+
+                    <p>
+                        Your available services will appear here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ORDERS AND ENQUIRIES -->
+            <div class="dashboard-bottom-grid">
+
+                <!-- ORDERS -->
+                <section class="dashboard-panel" id="my-orders">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>Recent Orders</h2>
+                            <p>Latest customer orders.</p>
+                        </div>
+
+                        <a href="manage-orders.html"
+                           class="edit-profile-button">
+
+                            View All
+
+                        </a>
+
+                    </div>
+
+                    <div class="empty-state">
+
+                        <div class="empty-state-icon">▧</div>
+
+                        <h3>No orders yet</h3>
+
+                        <p>
+                            Customer orders will appear here.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ENQUIRIES -->
+                <section class="dashboard-panel" id="enquiries">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>Customer Enquiries</h2>
+                            <p>Messages from potential customers.</p>
+                        </div>
+
+                        <a href="manage-enquiries.html"
+                           class="edit-profile-button">
+
+                            View All
+
+                        </a>
+
+                    </div>
+
+                    <div class="empty-state">
+
+                        <div class="empty-state-icon">✉</div>
+
+                        <h3>No enquiries yet</h3>
+
+                        <p>
+                            Customer enquiries will appear here.
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- CUSTOMERS -->
+            <section class="dashboard-panel business-table-panel"
+                     id="customers">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Customers</h2>
+                        <p>Manage your customer relationships.</p>
+                    </div>
+
+                    <a href="manage-customers.html"
+                       class="edit-profile-button">
+
+                        View All
+
+                    </a>
+
+                </div>
+
+                <div class="business-empty-state">
+
+                    <div class="empty-state-icon">♙</div>
+
+                    <h3>No customer records</h3>
+
+                    <p>
+                        Customer information will appear here
+                        when customers interact with your business.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ANALYTICS -->
+            <section class="dashboard-panel business-table-panel"
+                     id="analytics">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Business Analytics</h2>
+                        <p>Monitor your business performance.</p>
+                    </div>
+
+                </div>
+
+                <div class="business-empty-state">
+
+                    <div class="empty-state-icon">▥</div>
+
+                    <h3>Analytics not available yet</h3>
+
+                    <p>
+                        Your business performance statistics
+                        will appear here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- SETTINGS -->
+            <section class="dashboard-panel business-table-panel"
+                     id="settings">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Account Settings</h2>
+                        <p>Manage your business account.</p>
+                    </div>
+
+                </div>
+
+                <div class="business-empty-state">
+
+                    <div class="empty-state-icon">⚙</div>
+
+                    <h3>Account settings</h3>
+
+                    <p>
+                        Account preferences and security settings
+                        will be available here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+                <p>
+                    Connecting Malawi. Empowering Businesses.
+                </p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

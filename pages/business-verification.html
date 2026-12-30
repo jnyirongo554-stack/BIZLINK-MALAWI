@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Business Verification | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="business-verification-page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="container">
+
+            <a href="../index.html" class="logo">
+                BizLink<span>Malawi</span>
+            </a>
+
+            <nav class="main-navigation">
+
+                <ul class="nav-list">
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="businesses.html">Businesses</a></li>
+                    <li><a href="suppliers.html">Suppliers</a></li>
+                </ul>
+
+            </nav>
+
+            <div class="header-actions">
+                <a href="business-dashboard.html" class="btn btn-outline">
+                    Dashboard
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="verification-hero">
+
+        <div class="container">
+
+            <span class="section-label">Trust and Security</span>
+
+            <h1>Verify Your Business</h1>
+
+            <p>
+                Submit your business documents to help establish credibility
+                and build trust with customers on BizLink Malawi.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN -->
+    <main class="verification-main">
+
+        <div class="container">
+
+            <div class="verification-layout">
+
+                <!-- FORM -->
+                <section class="verification-form-container">
+
+                    <div class="form-heading">
+
+                        <h2>Business Verification Application</h2>
+
+                        <p>
+                            Complete the information and upload the
+                            required supporting documents.
+                        </p>
+
+                    </div>
+
+
+                    <form id="businessVerificationForm">
+
+                        <!-- BUSINESS INFORMATION -->
+                        <div class="verification-section">
+
+                            <h3>1. Business Information</h3>
+
+                            <div class="form-group">
+
+                                <label for="verificationBusinessName">
+                                    Registered Business Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="verificationBusinessName"
+                                    name="verificationBusinessName"
+                                    placeholder="Enter registered business name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+
+                                    <label for="verificationNumber">
+                                        Registration Number *
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="verificationNumber"
+                                        name="verificationNumber"
+                                        placeholder="Registration number"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="verificationTIN">
+                                        Tax Identification Number
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="verificationTIN"
+                                        name="verificationTIN"
+                                        placeholder="Enter TIN if applicable"
+                                    >
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- OWNER INFORMATION -->
+                        <div class="verification-section">
+
+                            <h3>2. Business Representative</h3>
+
+                            <div class="form-group">
+
+                                <label for="representativeName">
+                                    Full Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="representativeName"
+                                    name="representativeName"
+                                    placeholder="Enter representative's full name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+
+                                    <label for="representativeEmail">
+                                        Email Address *
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="representativeEmail"
+                                        name="representativeEmail"
+                                        placeholder="Enter email address"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="representativePhone">
+                                        Phone Number *
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="representativePhone"
+                                        name="representativePhone"
+                                        placeholder="Enter phone number"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DOCUMENTS -->
+                        <div class="verification-section">
+
+                            <h3>3. Supporting Documents</h3>
+
+                            <p class="verification-note">
+                                Upload clear and readable copies of your
+                                supporting business documents.
+                            </p>
+
+
+                            <div class="form-group">
+
+                                <label for="registrationDocument">
+                                    Business Registration Certificate *
+                                </label>
+
+                                <input
+                                    type="file"
+                                    id="registrationDocument"
+                                    name="registrationDocument"
+                                    accept=".pdf,.jpg,.jpeg,.png"
+                                    required
+                                >
+
+                                <small>PDF, JPG or PNG. Maximum 5MB.</small>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="taxDocument">
+                                    Tax Registration Document
+                                </label>
+
+                                <input
+                                    type="file"
+                                    id="taxDocument"
+                                    name="taxDocument"
+                                    accept=".pdf,.jpg,.jpeg,.png"
+                                >
+
+                                <small>Optional. PDF, JPG or PNG. Maximum 5MB.</small>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="identityDocument">
+                                    Representative's Identity Document *
+                                </label>
+
+                                <select
+                                    id="identityType"
+                                    name="identityType"
+                                    required
+                                >
+
+                                    <option value="">Select document type</option>
+                                    <option value="National ID">National ID</option>
+                                    <option value="Passport">Passport</option>
+                                    <option value="Driving Licence">Driving Licence</option>
+
+                                </select>
+
+                                <input
+                                    type="file"
+                                    id="identityDocument"
+                                    name="identityDocument"
+                                    accept=".pdf,.jpg,.jpeg,.png"
+                                    required
+                                >
+
+                                <small>PDF, JPG or PNG. Maximum 5MB.</small>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ADDITIONAL INFORMATION -->
+                        <div class="verification-section">
+
+                            <h3>4. Additional Information</h3>
+
+                            <div class="form-group">
+
+                                <label for="additionalInformation">
+                                    Additional Notes
+                                </label>
+
+                                <textarea
+                                    id="additionalInformation"
+                                    name="additionalInformation"
+                                    rows="4"
+                                    placeholder="Provide any additional information relevant to your application..."
+                                ></textarea>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DECLARATION -->
+                        <div class="verification-declaration">
+
+                            <input
+                                type="checkbox"
+                                id="verificationDeclaration"
+                                required
+                            >
+
+                            <label for="verificationDeclaration">
+                                I declare that the information and documents
+                                submitted are genuine and accurate, and I
+                                am authorised to submit them on behalf of
+                                this business.
+                            </label>
+
+                        </div>
+
+
+                        <!-- FEEDBACK -->
+                        <div
+                            id="verificationMessage"
+                            class="form-message"
+                            role="status"
+                            aria-live="polite"
+                        ></div>
+
+
+                        <!-- BUTTONS -->
+                        <div class="verification-actions">
+
+                            <a
+                                href="business-dashboard.html"
+                                class="btn btn-outline"
+                            >
+                                Cancel
+                            </a>
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary"
+                            >
+                                Submit for Verification
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- SIDEBAR -->
+                <aside class="verification-sidebar">
+
+                    <div class="verification-info-card">
+
+                        <div class="verification-icon">✓</div>
+
+                        <h3>Why Verify Your Business?</h3>
+
+                        <ul>
+
+                            <li>Establish credibility with customers.</li>
+
+                            <li>Demonstrate business identity.</li>
+
+                            <li>Build customer confidence.</li>
+
+                            <li>Support a trustworthy marketplace.</li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <div class="verification-info-card">
+
+                        <h3>Verification Process</h3>
+
+                        <div class="verification-step">
+                            <span>01</span>
+                            <p>Complete your business information.</p>
+                        </div>
+
+                        <div class="verification-step">
+                            <span>02</span>
+                            <p>Upload supporting documents.</p>
+                        </div>
+
+                        <div class="verification-step">
+                            <span>03</span>
+                            <p>Submit your application.</p>
+                        </div>
+
+                        <div class="verification-step">
+                            <span>04</span>
+                            <p>BizLink reviews your application.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="verification-warning">
+
+                        <h3>Important Notice</h3>
+
+                        <p>
+                            Only submit genuine business documents.
+                            Verification is subject to review and approval
+                            by the BizLink administration team.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="logo">
+                    BizLink<span>Malawi</span>
+                </a>
+
+                <p>
+                    Connecting businesses, customers and suppliers
+                    across Malawi.
+                </p>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

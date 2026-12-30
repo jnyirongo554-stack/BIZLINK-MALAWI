@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Product | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="add-product-page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container">
+
+            <a href="../index.html" class="logo">
+                BizLink<span>Malawi</span>
+            </a>
+
+            <nav class="main-navigation">
+                <ul class="nav-list">
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="businesses.html">Businesses</a></li>
+                    <li><a href="suppliers.html">Suppliers</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="business-dashboard.html" class="btn btn-outline">
+                    Dashboard
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="add-product-hero">
+        <div class="container">
+
+            <span class="section-label">Product Management</span>
+
+            <h1>Add a New Product</h1>
+
+            <p>
+                Showcase your products to customers across Malawi.
+                Provide accurate information to help buyers discover
+                and purchase your products.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="add-product-main">
+
+        <div class="container">
+
+            <div class="add-product-layout">
+
+                <!-- PRODUCT FORM -->
+                <section class="product-form-container">
+
+                    <div class="form-heading">
+                        <h2>Product Information</h2>
+                        <p>Fields marked with * are required.</p>
+                    </div>
+
+                    <form id="addProductForm">
+
+                        <!-- PRODUCT NAME -->
+                        <div class="form-group">
+                            <label for="productName">
+                                Product Name *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="productName"
+                                name="productName"
+                                placeholder="Enter product name"
+                                required
+                            >
+                        </div>
+
+
+                        <!-- CATEGORY -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="productCategory">
+                                    Product Category *
+                                </label>
+
+                                <select
+                                    id="productCategory"
+                                    name="productCategory"
+                                    required
+                                >
+                                    <option value="">Select category</option>
+                                    <option value="Electronics">Electronics</option>
+                                    <option value="Agriculture">Agriculture</option>
+                                    <option value="Food and Beverages">Food and Beverages</option>
+                                    <option value="Clothing">Clothing and Fashion</option>
+                                    <option value="Furniture">Furniture</option>
+                                    <option value="Construction">Construction Materials</option>
+                                    <option value="Automotive">Automotive</option>
+                                    <option value="Health and Beauty">Health and Beauty</option>
+                                    <option value="Home Appliances">Home Appliances</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="productCondition">
+                                    Product Condition *
+                                </label>
+
+                                <select
+                                    id="productCondition"
+                                    name="productCondition"
+                                    required
+                                >
+                                    <option value="">Select condition</option>
+                                    <option value="Brand New">Brand New</option>
+                                    <option value="Used">Used</option>
+                                    <option value="Refurbished">Refurbished</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+
+                        <!-- DESCRIPTION -->
+                        <div class="form-group">
+                            <label for="productDescription">
+                                Product Description *
+                            </label>
+
+                            <textarea
+                                id="productDescription"
+                                name="productDescription"
+                                rows="6"
+                                placeholder="Describe your product, including its features and specifications..."
+                                required
+                            ></textarea>
+                        </div>
+
+
+                        <!-- PRICE AND QUANTITY -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="productPrice">
+                                    Price (MWK) *
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="productPrice"
+                                    name="productPrice"
+                                    placeholder="e.g. 150000"
+                                    min="0"
+                                    step="0.01"
+                                    required
+                                >
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="productQuantity">
+                                    Available Quantity *
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="productQuantity"
+                                    name="productQuantity"
+                                    placeholder="Enter quantity"
+                                    min="1"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+
+
+                        <!-- LOCATION -->
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="productLocation">
+                                    Location *
+                                </label>
+
+                                <select
+                                    id="productLocation"
+                                    name="productLocation"
+                                    required
+                                >
+                                    <option value="">Select district</option>
+                                    <option>Lilongwe</option>
+                                    <option>Blantyre</option>
+                                    <option>Mzuzu</option>
+                                    <option>Zomba</option>
+                                    <option>Kasungu</option>
+                                    <option>Mzimba</option>
+                                    <option>Salima</option>
+                                    <option>Dedza</option>
+                                    <option>Ntcheu</option>
+                                    <option>Mangochi</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="productContact">
+                                    Contact Number *
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="productContact"
+                                    name="productContact"
+                                    placeholder="e.g. 0991234567"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRODUCT IMAGE -->
+                        <div class="form-group">
+
+                            <label for="productImage">
+                                Product Image *
+                            </label>
+
+                            <div class="image-upload-area">
+
+                                <input
+                                    type="file"
+                                    id="productImage"
+                                    name="productImage"
+                                    accept="image/*"
+                                    required
+                                >
+
+                                <p>Choose an image from your device.</p>
+
+                                <small>
+                                    Supported formats: JPG, PNG and WEBP.
+                                </small>
+
+                            </div>
+
+                            <div class="image-preview-container">
+                                <img
+                                    id="productImagePreview"
+                                    src=""
+                                    alt="Product preview"
+                                    hidden
+                                >
+                            </div>
+
+                        </div>
+
+
+                        <!-- TERMS -->
+                        <div class="form-checkbox">
+                            <input
+                                type="checkbox"
+                                id="productAgreement"
+                                required
+                            >
+
+                            <label for="productAgreement">
+                                I confirm that the information provided
+                                about this product is accurate.
+                            </label>
+                        </div>
+
+
+                        <!-- FEEDBACK -->
+                        <div
+                            id="addProductMessage"
+                            class="form-message"
+                            role="status"
+                            aria-live="polite"
+                        ></div>
+
+
+                        <!-- BUTTONS -->
+                        <div class="product-form-actions">
+
+                            <a href="business-dashboard.html" class="btn btn-outline">
+                                Cancel
+                            </a>
+
+                            <button type="submit" class="btn btn-primary">
+                                Publish Product
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- INFORMATION SIDEBAR -->
+                <aside class="product-guidelines">
+
+                    <div class="guideline-card">
+
+                        <div class="guideline-icon">✦</div>
+
+                        <h3>Product Listing Tips</h3>
+
+                        <ul>
+                            <li>Use a clear and descriptive product name.</li>
+                            <li>Provide accurate product information.</li>
+                            <li>Upload a high-quality product image.</li>
+                            <li>Set a competitive and realistic price.</li>
+                            <li>Provide a valid contact number.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <div class="guideline-card highlight-guideline">
+
+                        <h3>Reach More Customers</h3>
+
+                        <p>
+                            BizLink Malawi helps customers discover
+                            products from businesses and suppliers
+                            across the country.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">
+                    BizLink<span>Malawi</span>
+                </a>
+
+                <p>
+                    Connecting businesses, customers and suppliers
+                    across Malawi.
+                </p>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

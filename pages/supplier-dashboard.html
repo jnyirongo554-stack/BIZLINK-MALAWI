@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Supplier Dashboard | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="supplierSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                BizLink<span>Malawi</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">SP</div>
+
+            <div>
+                <h3>Supplier Name</h3>
+                <p>Supplier Account</p>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">SUPPLIER MANAGEMENT</p>
+
+            <a href="supplier-dashboard.html" class="dashboard-link active">
+                <span>▦</span>
+                Overview
+            </a>
+
+            <a href="#supplier-profile" class="dashboard-link">
+                <span>▤</span>
+                Supplier Profile
+            </a>
+
+            <a href="#inventory" class="dashboard-link">
+                <span>▣</span>
+                Inventory
+            </a>
+
+            <a href="#products" class="dashboard-link">
+                <span>◈</span>
+                My Products
+            </a>
+
+            <a href="#quotations" class="dashboard-link">
+                <span>▧</span>
+                Quotations
+            </a>
+
+            <a href="#orders" class="dashboard-link">
+                <span>▤</span>
+                Orders
+            </a>
+
+            <a href="#enquiries" class="dashboard-link">
+                <span>✉</span>
+                Enquiries
+            </a>
+
+            <p class="sidebar-heading">ACCOUNT</p>
+
+            <a href="#performance" class="dashboard-link">
+                <span>▥</span>
+                Performance
+            </a>
+
+            <a href="#settings" class="dashboard-link">
+                <span>⚙</span>
+                Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>↗</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div class="dashboard-topbar-left">
+
+                <button class="sidebar-toggle" id="supplierSidebarToggle">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Supplier Dashboard</h2>
+                    <p>Manage your supply operations.</p>
+                </div>
+
+            </div>
+
+            <div class="dashboard-topbar-right">
+
+                <button class="notification-button" aria-label="Notifications">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+
+                    <div class="profile-avatar small-avatar">SP</div>
+
+                    <div>
+                        <h4>Supplier Name</h4>
+                        <span>Supplier Account</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- WELCOME -->
+            <section class="dashboard-welcome">
+
+                <div>
+
+                    <span class="welcome-label">SUPPLIER MANAGEMENT</span>
+
+                    <h1>Welcome to Your Supplier Portal</h1>
+
+                    <p>
+                        Manage your inventory, showcase your products,
+                        respond to quotation requests and connect
+                        with businesses across Malawi.
+                    </p>
+
+                    <a href="#inventory" class="dashboard-primary-button">
+                        Manage Inventory →
+                    </a>
+
+                </div>
+
+                <div class="welcome-decoration">
+                    <span>BL</span>
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="dashboard-stats">
+
+                <div class="stat-card">
+                    <div class="stat-icon green-icon">▣</div>
+
+                    <div>
+                        <p>Listed Products</p>
+                        <h2>00</h2>
+                        <span>Products available</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon gold-icon">▤</div>
+
+                    <div>
+                        <p>Inventory Items</p>
+                        <h2>00</h2>
+                        <span>Items being managed</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon blue-icon">▧</div>
+
+                    <div>
+                        <p>Orders Received</p>
+                        <h2>00</h2>
+                        <span>Incoming orders</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon purple-icon">✉</div>
+
+                    <div>
+                        <p>Quotation Requests</p>
+                        <h2>00</h2>
+                        <span>Pending requests</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACTIONS -->
+            <section class="dashboard-section">
+
+                <div class="dashboard-section-heading">
+                    <div>
+                        <h2>Quick Actions</h2>
+                        <p>Manage your supplier activities.</p>
+                    </div>
+                </div>
+
+
+                <div class="quick-actions-grid">
+
+                    <!-- UPDATED ADD PRODUCT LINK -->
+                    <a href="add-product.html" class="quick-action-card">
+
+                        <span class="quick-action-icon">＋</span>
+
+                        <h3>Add Product</h3>
+
+                        <p>List a new product for potential buyers.</p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="#inventory" class="quick-action-card">
+
+                        <span class="quick-action-icon">▣</span>
+
+                        <h3>Update Inventory</h3>
+
+                        <p>Manage available stock and quantities.</p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="#quotations" class="quick-action-card">
+
+                        <span class="quick-action-icon">▤</span>
+
+                        <h3>View Quotations</h3>
+
+                        <p>Review customer quotation requests.</p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+
+                    <a href="#supplier-profile" class="quick-action-card">
+
+                        <span class="quick-action-icon">◈</span>
+
+                        <h3>Edit Supplier Profile</h3>
+
+                        <p>Update your supplier information.</p>
+
+                        <span class="action-arrow">→</span>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- SUPPLIER PROFILE -->
+            <section class="dashboard-panel supplier-profile-panel"
+                     id="supplier-profile">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Supplier Profile</h2>
+                        <p>Your supplier business information.</p>
+                    </div>
+
+                    <a href="#settings" class="edit-profile-button">
+                        Edit Profile
+                    </a>
+
+                </div>
+
+
+                <div class="supplier-profile-content">
+
+                    <div class="supplier-profile-logo">
+                        SP
+                    </div>
+
+                    <div class="supplier-profile-details">
+
+                        <h3>Your Supplier Name</h3>
+
+                        <p>Supplier category not selected</p>
+
+                        <div class="supplier-profile-meta">
+                            <span>📍 Location not provided</span>
+                            <span>✉ Email not provided</span>
+                            <span>☎ Phone not provided</span>
+                        </div>
+
+                        <span class="supplier-status">
+                            Profile not completed
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- INVENTORY -->
+            <section class="dashboard-panel supplier-table-panel"
+                     id="inventory">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Inventory Overview</h2>
+                        <p>Monitor your available stock.</p>
+                    </div>
+
+                    <!-- UPDATED ADD ITEM LINK -->
+                    <a href="add-product.html" class="edit-profile-button">
+                        + Add Item
+                    </a>
+
+                </div>
+
+                <div class="supplier-empty-state">
+
+                    <div class="empty-state-icon">▣</div>
+
+                    <h3>No inventory items</h3>
+
+                    <p>
+                        Your inventory records will appear here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- PRODUCTS -->
+            <section class="dashboard-panel supplier-table-panel"
+                     id="products">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>My Products</h2>
+                        <p>Products available to potential buyers.</p>
+                    </div>
+
+                    <!-- UPDATED ADD PRODUCT LINK -->
+                    <a href="add-product.html" class="edit-profile-button">
+                        + Add Product
+                    </a>
+
+                </div>
+
+                <div class="supplier-empty-state">
+
+                    <div class="empty-state-icon">◈</div>
+
+                    <h3>No products listed</h3>
+
+                    <p>
+                        Your published supplier products will appear here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUOTATIONS AND ORDERS -->
+            <div class="dashboard-bottom-grid">
+
+                <section class="dashboard-panel" id="quotations">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Quotation Requests</h2>
+                            <p>Requests from potential buyers.</p>
+                        </div>
+                    </div>
+
+                    <div class="empty-state">
+
+                        <div class="empty-state-icon">▤</div>
+
+                        <h3>No quotation requests</h3>
+
+                        <p>
+                            Incoming quotation requests will appear here.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <section class="dashboard-panel" id="orders">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Recent Orders</h2>
+                            <p>Orders received from customers.</p>
+                        </div>
+                    </div>
+
+                    <div class="empty-state">
+
+                        <div class="empty-state-icon">▧</div>
+
+                        <h3>No orders received</h3>
+
+                        <p>
+                            Your incoming orders will appear here.
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- ENQUIRIES -->
+            <section class="dashboard-panel supplier-table-panel"
+                     id="enquiries">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>Customer Enquiries</h2>
+                        <p>Messages from potential buyers.</p>
+                    </div>
+
+                </div>
+
+                <div class="supplier-empty-state">
+
+                    <div class="empty-state-icon">✉</div>
+
+                    <h3>No enquiries yet</h3>
+
+                    <p>
+                        Customer messages will appear here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+                <p>Connecting Malawi. Empowering Businesses.</p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

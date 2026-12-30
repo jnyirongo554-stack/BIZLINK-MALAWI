@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Listings | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page admin-dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar admin-sidebar" id="adminSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html" class="logo">
+                BizLink<span> Malawi</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">A</div>
+
+            <div>
+                <h3>Administrator</h3>
+                <p>System Admin</p>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">MAIN MENU</p>
+
+            <a href="admin-dashboard.html" class="dashboard-link">
+                <span>▦</span>
+                Dashboard
+            </a>
+
+            <a href="admin-users.html" class="dashboard-link">
+                <span>♙</span>
+                User Management
+            </a>
+
+            <a href="admin-businesses.html" class="dashboard-link">
+                <span>▣</span>
+                Business Approvals
+            </a>
+
+            <a href="admin-products.html" class="dashboard-link active">
+                <span>▤</span>
+                Product Listings
+            </a>
+
+            <a href="admin-services.html" class="dashboard-link">
+                <span>⚙</span>
+                Service Listings
+            </a>
+
+            <a href="admin-orders.html" class="dashboard-link">
+                <span>▧</span>
+                Orders & Transactions
+            </a>
+
+            <a href="admin-reports.html" class="dashboard-link">
+                <span>⚑</span>
+                Reports & Complaints
+            </a>
+
+            <a href="admin-analytics.html" class="dashboard-link">
+                <span>▥</span>
+                Platform Analytics
+            </a>
+
+            <p class="sidebar-heading">SYSTEM</p>
+
+            <a href="admin-settings.html" class="dashboard-link">
+                <span>⚙</span>
+                System Settings
+            </a>
+
+            <a href="../index.html" class="dashboard-link">
+                <span>⌂</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div class="topbar-left">
+
+                <button class="sidebar-toggle" id="adminSidebarToggle">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Product Listings</h2>
+                    <p>Monitor and manage marketplace products.</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+                <span class="admin-role">Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE INTRODUCTION -->
+            <div class="admin-page-heading">
+
+                <div>
+                    <span class="section-label">MARKETPLACE MANAGEMENT</span>
+
+                    <h1>Product Management</h1>
+
+                    <p>
+                        Monitor product listings published by registered
+                        businesses and suppliers across BizLink Malawi.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT STATISTICS -->
+            <div class="dashboard-stats admin-stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon">▤</div>
+
+                    <div>
+                        <p>Total Products</p>
+                        <h3 id="adminTotalProducts">0</h3>
+                        <span>All marketplace listings</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon">◷</div>
+
+                    <div>
+                        <p>Pending Review</p>
+                        <h3 id="adminPendingProducts">0</h3>
+                        <span>Awaiting review</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon">✓</div>
+
+                    <div>
+                        <p>Published</p>
+                        <h3 id="adminPublishedProducts">0</h3>
+                        <span>Active product listings</span>
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-icon">!</div>
+
+                    <div>
+                        <p>Removed</p>
+                        <h3 id="adminRemovedProducts">0</h3>
+                        <span>Removed from marketplace</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT MANAGEMENT -->
+            <div class="admin-management-panel">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h2>Marketplace Products</h2>
+
+                        <p>
+                            Review and monitor products listed on the platform.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTERS -->
+                <div class="admin-user-toolbar">
+
+                    <div class="admin-user-search">
+
+                        <input
+                            type="search"
+                            id="adminProductSearch"
+                            placeholder="Search product name or seller..."
+                        >
+
+                    </div>
+
+
+                    <div class="admin-user-filters">
+
+                        <select id="adminProductCategoryFilter">
+
+                            <option value="">All Categories</option>
+
+                            <option value="Electronics">Electronics</option>
+
+                            <option value="Agriculture">Agriculture</option>
+
+                            <option value="Food and Beverages">
+                                Food and Beverages
+                            </option>
+
+                            <option value="Clothing and Fashion">
+                                Clothing and Fashion
+                            </option>
+
+                            <option value="Construction Materials">
+                                Construction Materials
+                            </option>
+
+                            <option value="Furniture">Furniture</option>
+
+                            <option value="Automotive">Automotive</option>
+
+                            <option value="Other">Other</option>
+
+                        </select>
+
+
+                        <select id="adminProductStatusFilter">
+
+                            <option value="">All Statuses</option>
+
+                            <option value="Pending">Pending</option>
+
+                            <option value="Published">Published</option>
+
+                            <option value="Removed">Removed</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCTS TABLE -->
+                <div class="admin-table-container">
+
+                    <table class="admin-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Product</th>
+                                <th>Seller</th>
+                                <th>Category</th>
+                                <th>Price (MWK)</th>
+                                <th>Location</th>
+                                <th>Date Listed</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="adminProductsTable">
+
+                            <!-- Products will appear here
+                                 after backend integration. -->
+
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- EMPTY STATE -->
+                    <div
+                        class="admin-user-empty-state"
+                        id="adminProductsEmptyState"
+                    >
+
+                        <div class="empty-state-icon">▤</div>
+
+                        <h3>No Product Listings</h3>
+
+                        <p>
+                            Products published by registered businesses
+                            and suppliers will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TABLE FOOTER -->
+                <div class="admin-table-footer">
+
+                    <p id="adminProductResults">
+                        Showing 0 products
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT MANAGEMENT GUIDELINES -->
+            <div class="admin-management-panel">
+
+                <div class="admin-panel-heading">
+
+                    <div>
+                        <h2>Product Listing Guidelines</h2>
+
+                        <p>
+                            Standards for monitoring marketplace content.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="admin-guidelines-grid">
+
+                    <div class="admin-guideline-card">
+
+                        <h3>Product Accuracy</h3>
+
+                        <p>
+                            Ensure product descriptions, prices and
+                            images are accurate and appropriate.
+                        </p>
+
+                    </div>
+
+
+                    <div class="admin-guideline-card">
+
+                        <h3>Listing Compliance</h3>
+
+                        <p>
+                            Check that published products comply with
+                            platform rules and applicable requirements.
+                        </p>
+
+                    </div>
+
+
+                    <div class="admin-guideline-card">
+
+                        <h3>Content Monitoring</h3>
+
+                        <p>
+                            Investigate reported listings and take
+                            appropriate action when necessary.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; <span class="current-year"></span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+                <p>Admin Management Panel</p>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover manufacturers, wholesalers and distributors on BizLink Malawi.">
+    <title>Supplier Network | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container">
+
+            <a href="../index.html" class="logo">
+                Biz<span>Link</span>
+                <small>Malawi</small>
+            </a>
+
+            <nav class="main-navigation">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="businesses.html">Businesses</a></li>
+                    <li><a href="suppliers.html" class="active">Suppliers</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="login-link">Login</a>
+                <a href="register.html" class="btn btn-primary">Join BizLink</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="suppliers-hero">
+
+        <div class="container suppliers-hero-content">
+
+            <span class="section-label">BIZLINK SUPPLIER NETWORK</span>
+
+            <h1>
+                Connect with Trusted
+                <span>Suppliers in Malawi.</span>
+            </h1>
+
+            <p>
+                Discover manufacturers, wholesalers and distributors.
+                Find reliable business partners and grow your supply network
+                through one digital platform.
+            </p>
+
+            <div class="supplier-hero-actions">
+                <a href="#supplier-listings" class="btn btn-primary">
+                    Explore Suppliers
+                </a>
+
+                <a href="#supplier-registration" class="btn btn-outline">
+                    Become a Supplier
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH SECTION -->
+    <section class="supplier-search-section">
+
+        <div class="container">
+
+            <form class="supplier-search" id="supplierSearchForm">
+
+                <div class="supplier-search-input">
+                    <label for="supplierSearch">What are you looking for?</label>
+                    <input
+                        type="search"
+                        id="supplierSearch"
+                        placeholder="Search suppliers, products or industries..."
+                    >
+                </div>
+
+                <div class="supplier-search-location">
+                    <label for="supplierLocation">Location</label>
+
+                    <select id="supplierLocation">
+                        <option value="">All locations</option>
+                        <option value="Lilongwe">Lilongwe</option>
+                        <option value="Blantyre">Blantyre</option>
+                        <option value="Mzuzu">Mzuzu</option>
+                        <option value="Zomba">Zomba</option>
+                        <option value="Kasungu">Kasungu</option>
+                        <option value="Other">Other locations</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Search Suppliers
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="suppliers-main">
+
+        <div class="container">
+
+            <!-- CATEGORIES -->
+            <section class="supplier-categories">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">EXPLORE THE NETWORK</span>
+                        <h2>Browse Supplier Categories</h2>
+                        <p>Find suppliers according to your business needs.</p>
+                    </div>
+                </div>
+
+                <div class="supplier-category-grid">
+
+                    <a href="#supplier-listings" class="supplier-category-card">
+                        <span class="supplier-category-icon">🏭</span>
+                        <h3>Manufacturers</h3>
+                        <p>Producers and manufacturers.</p>
+                    </a>
+
+                    <a href="#supplier-listings" class="supplier-category-card">
+                        <span class="supplier-category-icon">📦</span>
+                        <h3>Wholesalers</h3>
+                        <p>Bulk products and wholesale goods.</p>
+                    </a>
+
+                    <a href="#supplier-listings" class="supplier-category-card">
+                        <span class="supplier-category-icon">🚚</span>
+                        <h3>Distributors</h3>
+                        <p>Product distribution networks.</p>
+                    </a>
+
+                    <a href="#supplier-listings" class="supplier-category-card">
+                        <span class="supplier-category-icon">🌾</span>
+                        <h3>Agricultural</h3>
+                        <p>Farm inputs and agricultural products.</p>
+                    </a>
+
+                    <a href="#supplier-listings" class="supplier-category-card">
+                        <span class="supplier-category-icon">🏗️</span>
+                        <h3>Construction</h3>
+                        <p>Building materials and equipment.</p>
+                    </a>
+
+                    <a href="#supplier-listings" class="supplier-category-card">
+                        <span class="supplier-category-icon">💻</span>
+                        <h3>Technology</h3>
+                        <p>Electronics and IT equipment.</p>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- SUPPLIER LISTINGS -->
+            <section class="supplier-listings" id="supplier-listings">
+
+                <div class="section-heading supplier-listing-heading">
+
+                    <div>
+                        <span class="section-label">BUSINESS CONNECTIONS</span>
+                        <h2>Featured Suppliers</h2>
+                        <p>Explore suppliers listed on the BizLink platform.</p>
+                    </div>
+
+                    <span class="supplier-count" id="supplierCount">
+                        6 suppliers
+                    </span>
+
+                </div>
+
+
+                <div class="supplier-listing-grid" id="supplierListingGrid">
+
+
+                    <!-- SUPPLIER 1 -->
+                    <article class="supplier-card"
+                        data-name="Green Harvest Agricultural Supplies"
+                        data-category="Agriculture"
+                        data-location="Lilongwe">
+
+                        <div class="supplier-card-top">
+                            <div class="supplier-logo">GH</div>
+                            <span class="supplier-type">Agriculture</span>
+                        </div>
+
+                        <div class="supplier-card-content">
+                            <h3>Green Harvest Supplies</h3>
+
+                            <p class="supplier-description">
+                                Illustrative supplier profile for agricultural
+                                inputs, farming equipment and related products.
+                            </p>
+
+                            <div class="supplier-details">
+                                <span>📍 Lilongwe</span>
+                                <span>🌾 Agricultural Supplies</span>
+                            </div>
+                        </div>
+
+                        <div class="supplier-card-footer">
+                            <span class="supplier-status">Sample listing</span>
+                            <a href="contact.html" class="supplier-view-button">
+                                Contact Supplier →
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SUPPLIER 2 -->
+                    <article class="supplier-card"
+                        data-name="BuildPro Construction Materials"
+                        data-category="Construction"
+                        data-location="Blantyre">
+
+                        <div class="supplier-card-top">
+                            <div class="supplier-logo">BP</div>
+                            <span class="supplier-type">Construction</span>
+                        </div>
+
+                        <div class="supplier-card-content">
+                            <h3>BuildPro Materials</h3>
+
+                            <p class="supplier-description">
+                                Illustrative supplier profile for cement,
+                                roofing materials and construction supplies.
+                            </p>
+
+                            <div class="supplier-details">
+                                <span>📍 Blantyre</span>
+                                <span>🏗️ Building Materials</span>
+                            </div>
+                        </div>
+
+                        <div class="supplier-card-footer">
+                            <span class="supplier-status">Sample listing</span>
+                            <a href="contact.html" class="supplier-view-button">
+                                Contact Supplier →
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SUPPLIER 3 -->
+                    <article class="supplier-card"
+                        data-name="TechWorld Electronics"
+                        data-category="Technology"
+                        data-location="Lilongwe">
+
+                        <div class="supplier-card-top">
+                            <div class="supplier-logo">TW</div>
+                            <span class="supplier-type">Technology</span>
+                        </div>
+
+                        <div class="supplier-card-content">
+                            <h3>TechWorld Electronics</h3>
+
+                            <p class="supplier-description">
+                                Illustrative supplier profile for computers,
+                                accessories and electronic equipment.
+                            </p>
+
+                            <div class="supplier-details">
+                                <span>📍 Lilongwe</span>
+                                <span>💻 Technology Products</span>
+                            </div>
+                        </div>
+
+                        <div class="supplier-card-footer">
+                            <span class="supplier-status">Sample listing</span>
+                            <a href="contact.html" class="supplier-view-button">
+                                Contact Supplier →
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SUPPLIER 4 -->
+                    <article class="supplier-card"
+                        data-name="Malawi Wholesale Traders"
+                        data-category="Wholesale"
+                        data-location="Mzuzu">
+
+                        <div class="supplier-card-top">
+                            <div class="supplier-logo">MW</div>
+                            <span class="supplier-type">Wholesale</span>
+                        </div>
+
+                        <div class="supplier-card-content">
+                            <h3>Malawi Wholesale Traders</h3>
+
+                            <p class="supplier-description">
+                                Illustrative supplier profile for general
+                                merchandise and wholesale products.
+                            </p>
+
+                            <div class="supplier-details">
+                                <span>📍 Mzuzu</span>
+                                <span>📦 Wholesale Products</span>
+                            </div>
+                        </div>
+
+                        <div class="supplier-card-footer">
+                            <span class="supplier-status">Sample listing</span>
+                            <a href="contact.html" class="supplier-view-button">
+                                Contact Supplier →
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SUPPLIER 5 -->
+                    <article class="supplier-card"
+                        data-name="Prime Industrial Manufacturers"
+                        data-category="Manufacturing"
+                        data-location="Blantyre">
+
+                        <div class="supplier-card-top">
+                            <div class="supplier-logo">PI</div>
+                            <span class="supplier-type">Manufacturing</span>
+                        </div>
+
+                        <div class="supplier-card-content">
+                            <h3>Prime Industrial Manufacturers</h3>
+
+                            <p class="supplier-description">
+                                Illustrative supplier profile for locally
+                                manufactured products and industrial goods.
+                            </p>
+
+                            <div class="supplier-details">
+                                <span>📍 Blantyre</span>
+                                <span>🏭 Manufacturing</span>
+                            </div>
+                        </div>
+
+                        <div class="supplier-card-footer">
+                            <span class="supplier-status">Sample listing</span>
+                            <a href="contact.html" class="supplier-view-button">
+                                Contact Supplier →
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SUPPLIER 6 -->
+                    <article class="supplier-card"
+                        data-name="FarmLink Distribution"
+                        data-category="Distribution"
+                        data-location="Zomba">
+
+                        <div class="supplier-card-top">
+                            <div class="supplier-logo">FD</div>
+                            <span class="supplier-type">Distribution</span>
+                        </div>
+
+                        <div class="supplier-card-content">
+                            <h3>FarmLink Distribution</h3>
+
+                            <p class="supplier-description">
+                                Illustrative supplier profile for agricultural
+                                product distribution and logistics.
+                            </p>
+
+                            <div class="supplier-details">
+                                <span>📍 Zomba</span>
+                                <span>🚚 Distribution</span>
+                            </div>
+                        </div>
+
+                        <div class="supplier-card-footer">
+                            <span class="supplier-status">Sample listing</span>
+                            <a href="contact.html" class="supplier-view-button">
+                                Contact Supplier →
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="supplier-empty-message" id="supplierEmptyMessage" hidden>
+                    No suppliers match your search. Try another keyword or location.
+                </p>
+
+            </section>
+
+
+            <!-- SUPPLIER REGISTRATION CTA -->
+            <section class="supplier-registration-cta" id="supplier-registration">
+
+                <div class="supplier-registration-content">
+
+                    <span class="section-label">GROW YOUR BUSINESS</span>
+
+                    <h2>Become a BizLink Supplier</h2>
+
+                    <p>
+                        Expand your market reach, connect with potential buyers
+                        and showcase your products to businesses across Malawi.
+                    </p>
+
+                    <a href="register.html" class="btn btn-primary">
+                        Register as a Supplier
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">
+                    Biz<span>Link</span>
+                    <small>Malawi</small>
+                </a>
+
+                <p>
+                    Connecting businesses, customers and opportunities
+                    across Malawi.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="products.html">Products</a>
+                <a href="services.html">Services</a>
+                <a href="businesses.html">Businesses</a>
+                <a href="suppliers.html">Suppliers</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Company</h3>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="register.html">Join BizLink</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Account</h3>
+                <a href="login.html">Login</a>
+                <a href="register.html">Create Account</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

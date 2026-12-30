@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page admin-dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar admin-sidebar" id="adminSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                <span class="brand-name">BizLink</span>
+                <span class="brand-country">MALAWI</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">AD</div>
+
+            <div class="profile-information">
+                <h3>Administrator</h3>
+                <span>System Admin</span>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">MAIN MENU</p>
+
+            <a href="admin-dashboard.html" class="dashboard-link active">
+                <span>▦</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="#users" class="dashboard-link">
+                <span>♙</span>
+                <span>User Management</span>
+            </a>
+
+            <a href="#businesses" class="dashboard-link">
+                <span>▣</span>
+                <span>Business Approvals</span>
+            </a>
+
+            <a href="#products" class="dashboard-link">
+                <span>◇</span>
+                <span>Product Listings</span>
+            </a>
+
+            <a href="#services" class="dashboard-link">
+                <span>⚙</span>
+                <span>Service Listings</span>
+            </a>
+
+            <a href="#orders" class="dashboard-link">
+                <span>▤</span>
+                <span>Orders & Transactions</span>
+            </a>
+
+            <p class="sidebar-heading">PLATFORM MANAGEMENT</p>
+
+            <a href="#reports" class="dashboard-link">
+                <span>▥</span>
+                <span>Reports & Complaints</span>
+            </a>
+
+            <a href="#analytics" class="dashboard-link">
+                <span>◷</span>
+                <span>Platform Analytics</span>
+            </a>
+
+            <a href="#settings" class="dashboard-link">
+                <span>⚙</span>
+                <span>System Settings</span>
+            </a>
+
+            <p class="sidebar-heading">ACCOUNT</p>
+
+            <a href="../index.html" class="dashboard-link">
+                <span>⌂</span>
+                <span>Visit Website</span>
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                <span>Logout</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>BizLink Malawi</p>
+            <span>Administration Panel</span>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div class="topbar-left">
+
+                <button class="sidebar-toggle" id="adminSidebarToggle">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Admin Dashboard</h2>
+                    <p>Manage and monitor the BizLink Malawi platform.</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="admin-notification">
+                    <span>♢</span>
+                    <span class="notification-indicator"></span>
+                </div>
+
+                <div class="topbar-admin">
+                    <div class="profile-avatar">AD</div>
+
+                    <div>
+                        <strong>Administrator</strong>
+                        <span>System Admin</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- WELCOME SECTION -->
+            <section class="dashboard-welcome admin-welcome">
+
+                <div>
+                    <span class="welcome-label">ADMINISTRATION OVERVIEW</span>
+
+                    <h1>Welcome Back, Administrator</h1>
+
+                    <p>
+                        Manage users, businesses, listings and activities
+                        across the BizLink Malawi platform.
+                    </p>
+                </div>
+
+                <div class="welcome-date">
+                    <span>PLATFORM STATUS</span>
+
+                    <strong>
+                        <i class="status-dot"></i>
+                        System Active
+                    </strong>
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="admin-stats-grid">
+
+                <div class="admin-stat-card">
+                    <div class="admin-stat-top">
+                        <span>Total Users</span>
+                        <span class="admin-stat-icon">♙</span>
+                    </div>
+
+                    <h2 id="totalUsers">0</h2>
+                    <p>Registered platform users</p>
+                </div>
+
+
+                <div class="admin-stat-card">
+                    <div class="admin-stat-top">
+                        <span>Registered Businesses</span>
+                        <span class="admin-stat-icon">▣</span>
+                    </div>
+
+                    <h2 id="totalBusinesses">0</h2>
+                    <p>Businesses on BizLink</p>
+                </div>
+
+
+                <div class="admin-stat-card">
+                    <div class="admin-stat-top">
+                        <span>Product Listings</span>
+                        <span class="admin-stat-icon">◇</span>
+                    </div>
+
+                    <h2 id="totalProducts">0</h2>
+                    <p>Published products</p>
+                </div>
+
+
+                <div class="admin-stat-card">
+                    <div class="admin-stat-top">
+                        <span>Service Listings</span>
+                        <span class="admin-stat-icon">⚙</span>
+                    </div>
+
+                    <h2 id="totalServices">0</h2>
+                    <p>Available services</p>
+                </div>
+
+
+                <div class="admin-stat-card">
+                    <div class="admin-stat-top">
+                        <span>Total Orders</span>
+                        <span class="admin-stat-icon">▤</span>
+                    </div>
+
+                    <h2 id="totalOrders">0</h2>
+                    <p>Orders recorded</p>
+                </div>
+
+
+                <div class="admin-stat-card">
+                    <div class="admin-stat-top">
+                        <span>Pending Approvals</span>
+                        <span class="admin-stat-icon">◷</span>
+                    </div>
+
+                    <h2 id="pendingApprovals">0</h2>
+                    <p>Awaiting administrator review</p>
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACTIONS -->
+            <section class="admin-quick-actions">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Quick Actions</h2>
+                        <p>Frequently used administration tools.</p>
+                    </div>
+                </div>
+
+                <div class="admin-action-grid">
+
+                    <a href="#users" class="admin-action-card">
+                        <span class="action-icon">♙</span>
+
+                        <div>
+                            <h3>Manage Users</h3>
+                            <p>View and manage platform accounts.</p>
+                        </div>
+
+                        <span class="action-arrow">→</span>
+                    </a>
+
+
+                    <a href="#businesses" class="admin-action-card">
+                        <span class="action-icon">▣</span>
+
+                        <div>
+                            <h3>Verify Businesses</h3>
+                            <p>Review business verification requests.</p>
+                        </div>
+
+                        <span class="action-arrow">→</span>
+                    </a>
+
+
+                    <a href="#products" class="admin-action-card">
+                        <span class="action-icon">◇</span>
+
+                        <div>
+                            <h3>Review Listings</h3>
+                            <p>Monitor products and services.</p>
+                        </div>
+
+                        <span class="action-arrow">→</span>
+                    </a>
+
+
+                    <a href="#reports" class="admin-action-card">
+                        <span class="action-icon">▥</span>
+
+                        <div>
+                            <h3>View Reports</h3>
+                            <p>Review complaints and reported content.</p>
+                        </div>
+
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- MANAGEMENT OVERVIEW -->
+            <section class="admin-management-grid">
+
+                <!-- RECENT USERS -->
+                <div class="dashboard-panel admin-panel" id="users">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Recent Users</h2>
+                            <p>Recently registered platform users.</p>
+                        </div>
+
+                        <a href="#users" class="panel-link">View All</a>
+                    </div>
+
+                    <div class="admin-table-wrapper">
+
+                        <table class="admin-table">
+
+                            <thead>
+                                <tr>
+                                    <th>User</th>
+                                    <th>Account Type</th>
+                                    <th>Date Joined</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="adminUsersTable">
+
+                                <tr>
+                                    <td colspan="4" class="admin-empty-cell">
+                                        No registered users available yet.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BUSINESS APPROVALS -->
+                <div class="dashboard-panel admin-panel" id="businesses">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Business Approvals</h2>
+                            <p>Businesses awaiting verification.</p>
+                        </div>
+
+                        <a href="#businesses" class="panel-link">View All</a>
+                    </div>
+
+                    <div class="approval-list">
+
+                        <div class="approval-empty-state">
+                            <div class="reports-icon">▣</div>
+
+                            <h3>No pending business approvals</h3>
+
+                            <p>
+                                New business verification requests
+                                will appear here.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PRODUCT AND SERVICE MANAGEMENT -->
+            <section class="admin-management-grid">
+
+                <div class="dashboard-panel admin-panel" id="products">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Product Listings</h2>
+                            <p>Manage products published on BizLink.</p>
+                        </div>
+
+                        <a href="#products" class="panel-link">View All</a>
+                    </div>
+
+                    <div class="reports-empty-state">
+
+                        <div class="reports-icon">◇</div>
+
+                        <h3>No product listings available</h3>
+
+                        <p>
+                            Products submitted by registered businesses
+                            and suppliers will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="dashboard-panel admin-panel" id="services">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Service Listings</h2>
+                            <p>Manage services published on BizLink.</p>
+                        </div>
+
+                        <a href="#services" class="panel-link">View All</a>
+                    </div>
+
+                    <div class="reports-empty-state">
+
+                        <div class="reports-icon">⚙</div>
+
+                        <h3>No service listings available</h3>
+
+                        <p>
+                            Services submitted by registered providers
+                            will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PLATFORM ACTIVITY -->
+            <section class="admin-management-grid">
+
+                <div class="dashboard-panel admin-panel" id="orders">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Recent Platform Orders</h2>
+                            <p>Overview of marketplace transactions.</p>
+                        </div>
+
+                        <a href="#orders" class="panel-link">View All</a>
+                    </div>
+
+                    <div class="admin-table-wrapper">
+
+                        <table class="admin-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Amount</th>
+                                    <th>Payment</th>
+                                    <th>Order Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="adminOrdersTable">
+
+                                <tr>
+                                    <td colspan="5" class="admin-empty-cell">
+                                        No orders available yet.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PLATFORM SUMMARY -->
+                <div class="dashboard-panel admin-panel" id="analytics">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Platform Overview</h2>
+                            <p>Platform account distribution.</p>
+                        </div>
+                    </div>
+
+                    <div class="platform-summary">
+
+                        <div class="reports-empty-state">
+
+                            <div class="reports-icon">◷</div>
+
+                            <h3>No analytics available</h3>
+
+                            <p>
+                                Platform statistics and account
+                                distribution will appear here once
+                                registration data becomes available.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- REPORTS -->
+            <section class="dashboard-panel admin-panel reports-panel"
+                     id="reports">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Reports & Complaints</h2>
+                        <p>Monitor issues reported by platform users.</p>
+                    </div>
+
+                    <a href="#reports" class="panel-link">View Reports</a>
+                </div>
+
+                <div class="reports-empty-state">
+
+                    <div class="reports-icon">▤</div>
+
+                    <h3>No reports or complaints available</h3>
+
+                    <p>
+                        Reported listings, complaints and user concerns
+                        will appear here when submitted.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- SYSTEM SETTINGS -->
+            <section class="dashboard-panel admin-panel reports-panel"
+                     id="settings">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>System Settings</h2>
+                        <p>Manage platform configuration and administration.</p>
+                    </div>
+                </div>
+
+                <div class="reports-empty-state">
+
+                    <div class="reports-icon">⚙</div>
+
+                    <h3>System settings</h3>
+
+                    <p>
+                        Platform configuration options will be
+                        available here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+                <span>Administrator Control Panel</span>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

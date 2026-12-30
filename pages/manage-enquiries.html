@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Enquiries | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="enquiriesSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                BizLink<span>Malawi</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">BN</div>
+
+            <div>
+                <h3>Business Name</h3>
+                <p>Business Owner</p>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <p class="sidebar-heading">BUSINESS MANAGEMENT</p>
+
+            <a href="business-dashboard.html" class="dashboard-link">
+                <span>▦</span> Overview
+            </a>
+
+            <a href="business-dashboard.html#business-profile"
+               class="dashboard-link">
+                <span>▤</span> Business Profile
+            </a>
+
+            <a href="business-dashboard.html#my-products"
+               class="dashboard-link">
+                <span>▣</span> My Products
+            </a>
+
+            <a href="business-dashboard.html#my-services"
+               class="dashboard-link">
+                <span>⚙</span> My Services
+            </a>
+
+            <a href="manage-orders.html" class="dashboard-link">
+                <span>▧</span> Orders
+            </a>
+
+            <a href="business-dashboard.html#customers"
+               class="dashboard-link">
+                <span>♙</span> Customers
+            </a>
+
+            <a href="manage-enquiries.html"
+               class="dashboard-link active">
+                <span>✉</span> Enquiries
+            </a>
+
+            <p class="sidebar-heading">ACCOUNT</p>
+
+            <a href="business-dashboard.html#analytics"
+               class="dashboard-link">
+                <span>▥</span> Analytics
+            </a>
+
+            <a href="business-dashboard.html#settings"
+               class="dashboard-link">
+                <span>⚙</span> Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>↗</span> Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span> Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div class="dashboard-topbar-left">
+
+                <button
+                    class="sidebar-toggle"
+                    id="enquiriesSidebarToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                    ☰
+
+                </button>
+
+                <div>
+                    <h2>Customer Enquiries</h2>
+                    <p>Manage communication with your customers.</p>
+                </div>
+
+            </div>
+
+            <div class="dashboard-topbar-right">
+
+                <button class="notification-button"
+                        aria-label="Notifications">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="profile-avatar small-avatar">BN</div>
+
+                    <div>
+                        <h4>Business Name</h4>
+                        <span>Business Owner</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <div class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <section class="enquiries-page-heading">
+
+                <div>
+                    <span class="welcome-label">CUSTOMER COMMUNICATION</span>
+
+                    <h1>Manage Enquiries</h1>
+
+                    <p>
+                        Read customer enquiries, respond to questions
+                        and maintain professional communication.
+                    </p>
+                </div>
+
+                <a href="business-dashboard.html"
+                   class="orders-back-button">
+                    ← Back to Dashboard
+                </a>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <section class="dashboard-stats">
+
+                <div class="stat-card">
+                    <div class="stat-icon green-icon">✉</div>
+
+                    <div>
+                        <p>Total Enquiries</p>
+                        <h2 id="totalEnquiries">06</h2>
+                        <span>All received messages</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon gold-icon">●</div>
+
+                    <div>
+                        <p>Unread</p>
+                        <h2 id="unreadEnquiries">02</h2>
+                        <span>Awaiting review</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue-icon">↻</div>
+
+                    <div>
+                        <p>Replied</p>
+                        <h2 id="repliedEnquiries">02</h2>
+                        <span>Responses sent</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple-icon">✓</div>
+
+                    <div>
+                        <p>Resolved</p>
+                        <h2 id="resolvedEnquiries">02</h2>
+                        <span>Successfully handled</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- ENQUIRY MANAGEMENT -->
+            <section class="dashboard-panel enquiries-management-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>All Enquiries</h2>
+                        <p>Customer messages received by your business.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="enquiries-toolbar">
+
+                    <div class="enquiries-search">
+                        <span>⌕</span>
+
+                        <input
+                            type="search"
+                            id="enquirySearch"
+                            placeholder="Search customer or subject..."
+                        >
+                    </div>
+
+                    <select id="enquiryStatusFilter"
+                            aria-label="Filter enquiries">
+
+                        <option value="all">All Enquiries</option>
+                        <option value="Unread">Unread</option>
+                        <option value="Read">Read</option>
+                        <option value="Replied">Replied</option>
+                        <option value="Resolved">Resolved</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ENQUIRY LAYOUT -->
+                <div class="enquiries-layout">
+
+                    <!-- MESSAGE LIST -->
+                    <div class="enquiry-list" id="enquiryList">
+
+                        <!-- ENQUIRY 1 -->
+                        <article class="enquiry-item unread"
+                                 data-status="Unread"
+                                 data-name="Mary Tembo"
+                                 data-subject="Product availability"
+                                 data-email="mary@example.com"
+                                 data-phone="0991234567"
+                                 data-message="Hello, I am interested in purchasing your products. Could you please confirm whether the items are currently available and whether delivery is available in Lilongwe?"
+                                 data-date="24 December 2026">
+
+                            <div class="enquiry-avatar">MT</div>
+
+                            <div class="enquiry-preview">
+
+                                <div class="enquiry-preview-top">
+                                    <h3>Mary Tembo</h3>
+                                    <span>10:30 AM</span>
+                                </div>
+
+                                <h4>Product availability</h4>
+
+                                <p>
+                                    Hello, I am interested in purchasing
+                                    your products...
+                                </p>
+
+                                <span class="enquiry-badge unread-badge">
+                                    Unread
+                                </span>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ENQUIRY 2 -->
+                        <article class="enquiry-item unread"
+                                 data-status="Unread"
+                                 data-name="Peter Kamanga"
+                                 data-subject="Service quotation"
+                                 data-email="peter@example.com"
+                                 data-phone="0881234567"
+                                 data-message="Good morning. I would like to request a quotation for your services. Please let me know your pricing and the process for booking."
+                                 data-date="24 December 2026">
+
+                            <div class="enquiry-avatar">PK</div>
+
+                            <div class="enquiry-preview">
+
+                                <div class="enquiry-preview-top">
+                                    <h3>Peter Kamanga</h3>
+                                    <span>09:15 AM</span>
+                                </div>
+
+                                <h4>Service quotation</h4>
+
+                                <p>
+                                    Good morning. I would like to request
+                                    a quotation...
+                                </p>
+
+                                <span class="enquiry-badge unread-badge">
+                                    Unread
+                                </span>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ENQUIRY 3 -->
+                        <article class="enquiry-item"
+                                 data-status="Replied"
+                                 data-name="Grace Mbewe"
+                                 data-subject="Business partnership"
+                                 data-email="grace@example.com"
+                                 data-phone="0998765432"
+                                 data-message="I would like to discuss a possible business partnership with your company. Please let me know when we can arrange a meeting."
+                                 data-date="23 December 2026">
+
+                            <div class="enquiry-avatar">GM</div>
+
+                            <div class="enquiry-preview">
+
+                                <div class="enquiry-preview-top">
+                                    <h3>Grace Mbewe</h3>
+                                    <span>Yesterday</span>
+                                </div>
+
+                                <h4>Business partnership</h4>
+
+                                <p>
+                                    I would like to discuss a possible
+                                    business partnership...
+                                </p>
+
+                                <span class="enquiry-badge replied-badge">
+                                    Replied
+                                </span>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ENQUIRY 4 -->
+                        <article class="enquiry-item"
+                                 data-status="Read"
+                                 data-name="John Banda"
+                                 data-subject="Delivery information"
+                                 data-email="john@example.com"
+                                 data-phone="0887654321"
+                                 data-message="Do you offer delivery services outside Lilongwe? I would like to know whether you can deliver products to Mzuzu."
+                                 data-date="22 December 2026">
+
+                            <div class="enquiry-avatar">JB</div>
+
+                            <div class="enquiry-preview">
+
+                                <div class="enquiry-preview-top">
+                                    <h3>John Banda</h3>
+                                    <span>22 Dec</span>
+                                </div>
+
+                                <h4>Delivery information</h4>
+
+                                <p>
+                                    Do you offer delivery services
+                                    outside Lilongwe...
+                                </p>
+
+                                <span class="enquiry-badge read-badge">
+                                    Read
+                                </span>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ENQUIRY 5 -->
+                        <article class="enquiry-item"
+                                 data-status="Resolved"
+                                 data-name="Chisomo Nkhoma"
+                                 data-subject="Product information"
+                                 data-email="chisomo@example.com"
+                                 data-phone="0997654321"
+                                 data-message="I wanted to know more about the specifications and features of the product. Thank you for the information provided."
+                                 data-date="20 December 2026">
+
+                            <div class="enquiry-avatar">CN</div>
+
+                            <div class="enquiry-preview">
+
+                                <div class="enquiry-preview-top">
+                                    <h3>Chisomo Nkhoma</h3>
+                                    <span>20 Dec</span>
+                                </div>
+
+                                <h4>Product information</h4>
+
+                                <p>
+                                    I wanted to know more about the
+                                    product specifications...
+                                </p>
+
+                                <span class="enquiry-badge resolved-badge">
+                                    Resolved
+                                </span>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ENQUIRY 6 -->
+                        <article class="enquiry-item"
+                                 data-status="Resolved"
+                                 data-name="Thomas Ngwira"
+                                 data-subject="General enquiry"
+                                 data-email="thomas@example.com"
+                                 data-phone="0886543210"
+                                 data-message="I would like to learn more about your business and the products you currently offer."
+                                 data-date="19 December 2026">
+
+                            <div class="enquiry-avatar">TN</div>
+
+                            <div class="enquiry-preview">
+
+                                <div class="enquiry-preview-top">
+                                    <h3>Thomas Ngwira</h3>
+                                    <span>19 Dec</span>
+                                </div>
+
+                                <h4>General enquiry</h4>
+
+                                <p>
+                                    I would like to learn more about
+                                    your business...
+                                </p>
+
+                                <span class="enquiry-badge resolved-badge">
+                                    Resolved
+                                </span>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- MESSAGE DETAILS -->
+                    <div class="enquiry-details" id="enquiryDetails">
+
+                        <div class="enquiry-empty-details"
+                             id="enquiryEmptyDetails">
+
+                            <div>✉</div>
+
+                            <h3>Select an enquiry</h3>
+
+                            <p>
+                                Select a customer message to view
+                                its details and respond.
+                            </p>
+
+                        </div>
+
+
+                        <div id="enquiryDetailContent" hidden>
+
+                            <div class="enquiry-detail-header">
+
+                                <div>
+                                    <span class="welcome-label">
+                                        ENQUIRY DETAILS
+                                    </span>
+
+                                    <h2 id="detailSubject"></h2>
+                                </div>
+
+                                <span id="detailStatus"
+                                      class="enquiry-badge">
+                                </span>
+
+                            </div>
+
+
+                            <div class="enquiry-sender">
+
+                                <div class="enquiry-avatar large-enquiry-avatar"
+                                     id="detailAvatar">
+                                </div>
+
+                                <div>
+                                    <h3 id="detailName"></h3>
+                                    <p id="detailDate"></p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="enquiry-contact-details">
+
+                                <div>
+                                    <span>Email</span>
+                                    <strong id="detailEmail"></strong>
+                                </div>
+
+                                <div>
+                                    <span>Phone</span>
+                                    <strong id="detailPhone"></strong>
+                                </div>
+
+                            </div>
+
+
+                            <div class="enquiry-message-box">
+
+                                <h3>Customer Message</h3>
+
+                                <p id="detailMessage"></p>
+
+                            </div>
+
+
+                            <div class="enquiry-reply-section">
+
+                                <label for="enquiryReply">
+                                    Your Response
+                                </label>
+
+                                <textarea
+                                    id="enquiryReply"
+                                    rows="5"
+                                    placeholder="Write your response to the customer..."
+                                ></textarea>
+
+                                <button id="sendEnquiryReply"
+                                        class="send-reply-button">
+
+                                    Send Reply
+
+                                </button>
+
+                                <button id="resolveEnquiry"
+                                        class="resolve-enquiry-button">
+
+                                    Mark as Resolved
+
+                                </button>
+
+                                <p id="enquiryActionMessage"
+                                   aria-live="polite">
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="enquiries-empty-message"
+                     id="enquiriesEmptyMessage"
+                     hidden>
+
+                    <h3>No enquiries found</h3>
+
+                    <p>Try adjusting your search or filter.</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; <span class="current-year">2026</span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+
+                <p>
+                    Connecting Malawi. Empowering Businesses.
+                </p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

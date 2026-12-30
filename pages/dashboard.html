@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="dashboard-sidebar" id="dashboardSidebar">
+
+            <div class="dashboard-brand">
+                <a href="../index.html">
+                    BizLink<span>Malawi</span>
+                </a>
+            </div>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">JN</div>
+
+                <div>
+                    <h3>John Nyirongo</h3>
+                    <p>Customer Account</p>
+                </div>
+            </div>
+
+            <nav class="dashboard-navigation">
+
+                <p class="sidebar-heading">MAIN MENU</p>
+
+                <a href="dashboard.html" class="dashboard-link active">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="products.html" class="dashboard-link">
+                    <span>▣</span>
+                    Explore Products
+                </a>
+
+                <a href="services.html" class="dashboard-link">
+                    <span>⚙</span>
+                    Explore Services
+                </a>
+
+                <a href="businesses.html" class="dashboard-link">
+                    <span>▤</span>
+                    Businesses
+                </a>
+
+                <a href="suppliers.html" class="dashboard-link">
+                    <span>◈</span>
+                    Suppliers
+                </a>
+
+
+                <p class="sidebar-heading">MY ACCOUNT</p>
+
+                <a href="#profile" class="dashboard-link">
+                    <span>◉</span>
+                    My Profile
+                </a>
+
+                <a href="#orders" class="dashboard-link">
+                    <span>▧</span>
+                    My Orders
+                </a>
+
+                <a href="#messages" class="dashboard-link">
+                    <span>✉</span>
+                    Messages
+                </a>
+
+                <a href="#settings" class="dashboard-link">
+                    <span>⚙</span>
+                    Settings
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="../index.html" class="dashboard-link">
+                    <span>↗</span>
+                    Visit Website
+                </a>
+
+                <a href="login.html" class="dashboard-link logout-link">
+                    <span>⇥</span>
+                    Logout
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <!-- TOP BAR -->
+            <header class="dashboard-topbar">
+
+                <div class="dashboard-topbar-left">
+
+                    <button class="sidebar-toggle" id="sidebarToggle">
+                        ☰
+                    </button>
+
+                    <div>
+                        <h2>Dashboard</h2>
+                        <p>Welcome back, John!</p>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-topbar-right">
+
+                    <button class="notification-button" aria-label="Notifications">
+                        ♧
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="topbar-user">
+                        <div class="profile-avatar small-avatar">JN</div>
+
+                        <div>
+                            <h4>John Nyirongo</h4>
+                            <span>Customer</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <div class="dashboard-content">
+
+                <!-- WELCOME BANNER -->
+                <section class="dashboard-welcome">
+
+                    <div>
+                        <span class="welcome-label">BIZLINK MALAWI</span>
+
+                        <h1>Welcome to your Dashboard</h1>
+
+                        <p>
+                            Discover businesses, explore products,
+                            connect with suppliers and manage your activities.
+                        </p>
+
+                        <a href="products.html" class="dashboard-primary-button">
+                            Explore Marketplace →
+                        </a>
+                    </div>
+
+                    <div class="welcome-decoration">
+                        <span>BL</span>
+                    </div>
+
+                </section>
+
+
+                <!-- STATISTICS -->
+                <section class="dashboard-stats">
+
+                    <div class="stat-card">
+                        <div class="stat-icon green-icon">▣</div>
+
+                        <div>
+                            <p>My Orders</p>
+                            <h2>00</h2>
+                            <span>No orders yet</span>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon gold-icon">♡</div>
+
+                        <div>
+                            <p>Saved Items</p>
+                            <h2>00</h2>
+                            <span>Saved products</span>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue-icon">✉</div>
+
+                        <div>
+                            <p>Messages</p>
+                            <h2>00</h2>
+                            <span>No new messages</span>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple-icon">◈</div>
+
+                        <div>
+                            <p>Account Status</p>
+                            <h2>Active</h2>
+                            <span>Frontend demonstration</span>
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <!-- QUICK ACTIONS -->
+                <section class="dashboard-section">
+
+                    <div class="dashboard-section-heading">
+                        <div>
+                            <h2>Quick Actions</h2>
+                            <p>What would you like to do today?</p>
+                        </div>
+                    </div>
+
+
+                    <div class="quick-actions-grid">
+
+                        <a href="products.html" class="quick-action-card">
+                            <span class="quick-action-icon">▣</span>
+                            <h3>Explore Products</h3>
+                            <p>Discover products available on BizLink.</p>
+                            <span class="action-arrow">→</span>
+                        </a>
+
+
+                        <a href="services.html" class="quick-action-card">
+                            <span class="quick-action-icon">⚙</span>
+                            <h3>Find Services</h3>
+                            <p>Connect with professional service providers.</p>
+                            <span class="action-arrow">→</span>
+                        </a>
+
+
+                        <a href="businesses.html" class="quick-action-card">
+                            <span class="quick-action-icon">▤</span>
+                            <h3>Find Businesses</h3>
+                            <p>Explore businesses across Malawi.</p>
+                            <span class="action-arrow">→</span>
+                        </a>
+
+
+                        <a href="suppliers.html" class="quick-action-card">
+                            <span class="quick-action-icon">◈</span>
+                            <h3>Find Suppliers</h3>
+                            <p>Discover suppliers and business partners.</p>
+                            <span class="action-arrow">→</span>
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- LOWER DASHBOARD -->
+                <div class="dashboard-bottom-grid">
+
+                    <!-- RECENT ACTIVITY -->
+                    <section class="dashboard-panel">
+
+                        <div class="panel-heading">
+                            <div>
+                                <h2>Recent Activity</h2>
+                                <p>Your latest account activities</p>
+                            </div>
+                        </div>
+
+                        <div class="empty-state">
+
+                            <div class="empty-state-icon">▤</div>
+
+                            <h3>No recent activity</h3>
+
+                            <p>
+                                Your recent orders, enquiries and
+                                interactions will appear here.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- PROFILE COMPLETION -->
+                    <section class="dashboard-panel">
+
+                        <div class="panel-heading">
+                            <div>
+                                <h2>Account Overview</h2>
+                                <p>Manage your account information</p>
+                            </div>
+                        </div>
+
+                        <div class="account-overview">
+
+                            <div class="overview-profile">
+                                <div class="profile-avatar large-avatar">
+                                    JN
+                                </div>
+
+                                <div>
+                                    <h3>John Nyirongo</h3>
+                                    <p>Customer Account</p>
+                                </div>
+                            </div>
+
+                            <div class="account-detail">
+                                <span>Account Type</span>
+                                <strong>Customer</strong>
+                            </div>
+
+                            <div class="account-detail">
+                                <span>Email Address</span>
+                                <strong>Not provided</strong>
+                            </div>
+
+                            <div class="account-detail">
+                                <span>Phone Number</span>
+                                <strong>Not provided</strong>
+                            </div>
+
+                            <a href="#profile" class="edit-profile-button">
+                                Manage Profile →
+                            </a>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- FOOTER -->
+                <footer class="dashboard-footer">
+
+                    <p>
+                        &copy; <span class="current-year">2026</span>
+                        BizLink Malawi. All rights reserved.
+                    </p>
+
+                    <p>Connecting Malawi. Empowering Businesses.</p>
+
+                </footer>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

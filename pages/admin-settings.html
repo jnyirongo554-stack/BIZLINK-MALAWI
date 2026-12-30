@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Platform Settings | BizLink Malawi</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body class="dashboard-page admin-dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="adminSidebar">
+
+        <div class="dashboard-brand">
+            <a href="../index.html">
+                <span class="brand-name">BizLink</span>
+                <span class="brand-country">MALAWI</span>
+            </a>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">A</div>
+            <div>
+                <h3>Administrator</h3>
+                <p>Platform Management</p>
+            </div>
+        </div>
+
+        <nav class="dashboard-navigation">
+
+            <a href="admin-dashboard.html" class="dashboard-link">
+                <span>▦</span>
+                Dashboard
+            </a>
+
+            <a href="admin-users.html" class="dashboard-link">
+                <span>♙</span>
+                User Management
+            </a>
+
+            <a href="admin-businesses.html" class="dashboard-link">
+                <span>▣</span>
+                Business Applications
+            </a>
+
+            <a href="admin-products.html" class="dashboard-link">
+                <span>◇</span>
+                Product Listings
+            </a>
+
+            <a href="admin-services.html" class="dashboard-link">
+                <span>⚙</span>
+                Service Listings
+            </a>
+
+            <a href="admin-orders.html" class="dashboard-link">
+                <span>▤</span>
+                Orders & Transactions
+            </a>
+
+            <a href="admin-reports.html" class="dashboard-link">
+                <span>⚑</span>
+                Reports & Complaints
+            </a>
+
+            <a href="admin-analytics.html" class="dashboard-link">
+                <span>▥</span>
+                Platform Analytics
+            </a>
+
+            <a href="admin-settings.html" class="dashboard-link active">
+                <span>⚙</span>
+                Platform Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../index.html" class="dashboard-link">
+                <span>⌂</span>
+                Visit Website
+            </a>
+
+            <a href="login.html" class="dashboard-link logout-link">
+                <span>⇥</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <button class="sidebar-toggle" id="adminSidebarToggle">
+                ☰
+            </button>
+
+            <div class="topbar-heading">
+                <h2>Platform Settings</h2>
+                <p>Configure and manage BizLink Malawi.</p>
+            </div>
+
+            <div class="topbar-actions">
+                <span class="admin-role">Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <div class="admin-page-heading">
+
+                <div>
+                    <span class="section-label">SYSTEM CONFIGURATION</span>
+                    <h1>Platform Settings</h1>
+                    <p>
+                        Manage platform information, marketplace preferences,
+                        registration and security configurations.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- SETTINGS NAVIGATION -->
+            <div class="settings-layout">
+
+                <aside class="settings-navigation">
+
+                    <a href="#generalSettings" class="settings-nav-link active">
+                        <span>⚙</span>
+                        General Settings
+                    </a>
+
+                    <a href="#registrationSettings" class="settings-nav-link">
+                        <span>♙</span>
+                        Registration
+                    </a>
+
+                    <a href="#marketplaceSettings" class="settings-nav-link">
+                        <span>◇</span>
+                        Marketplace
+                    </a>
+
+                    <a href="#communicationSettings" class="settings-nav-link">
+                        <span>✉</span>
+                        Communication
+                    </a>
+
+                    <a href="#securitySettings" class="settings-nav-link">
+                        <span>▣</span>
+                        Security
+                    </a>
+
+                    <a href="#maintenanceSettings" class="settings-nav-link">
+                        <span>⚡</span>
+                        Maintenance
+                    </a>
+
+                </aside>
+
+
+                <!-- SETTINGS CONTENT -->
+                <div class="settings-content">
+
+
+                    <!-- GENERAL SETTINGS -->
+                    <section class="dashboard-panel settings-panel"
+                        id="generalSettings">
+
+                        <div class="settings-section-heading">
+                            <div>
+                                <h3>General Settings</h3>
+                                <p>Manage the basic information of the platform.</p>
+                            </div>
+                        </div>
+
+                        <form id="generalSettingsForm">
+
+                            <div class="settings-form-grid">
+
+                                <div class="form-group">
+                                    <label for="platformName">Platform Name</label>
+                                    <input type="text"
+                                        id="platformName"
+                                        value="BizLink Malawi"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="platformEmail">Official Email</label>
+                                    <input type="email"
+                                        id="platformEmail"
+                                        placeholder="Enter official email">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="platformPhone">Contact Number</label>
+                                    <input type="tel"
+                                        id="platformPhone"
+                                        placeholder="Enter contact number">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="platformLocation">Platform Location</label>
+                                    <input type="text"
+                                        id="platformLocation"
+                                        value="Malawi">
+                                </div>
+
+                            </div>
+
+                            <div class="form-group">
+                                <label for="platformDescription">Platform Description</label>
+                                <textarea id="platformDescription"
+                                    rows="4"
+                                    placeholder="Enter platform description"></textarea>
+                            </div>
+
+                            <button type="submit" class="dashboard-button">
+                                Save General Settings
+                            </button>
+
+                            <p class="settings-feedback" id="generalSettingsMessage"></p>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- REGISTRATION SETTINGS -->
+                    <section class="dashboard-panel settings-panel"
+                        id="registrationSettings">
+
+                        <div class="settings-section-heading">
+                            <div>
+                                <h3>Registration Settings</h3>
+                                <p>Control how users register on the platform.</p>
+                            </div>
+                        </div>
+
+                        <form id="registrationSettingsForm">
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Allow New Registrations</h4>
+                                    <p>Allow new users to create accounts.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="allowRegistrations"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Business Registration</h4>
+                                    <p>Allow businesses to register accounts.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="allowBusinessRegistration"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Supplier Registration</h4>
+                                    <p>Allow suppliers to create accounts.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="allowSupplierRegistration"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Require Email Verification</h4>
+                                    <p>Require users to verify their email addresses.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="requireEmailVerification">
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+                            <button type="submit" class="dashboard-button">
+                                Save Registration Settings
+                            </button>
+
+                            <p class="settings-feedback"
+                                id="registrationSettingsMessage"></p>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- MARKETPLACE SETTINGS -->
+                    <section class="dashboard-panel settings-panel"
+                        id="marketplaceSettings">
+
+                        <div class="settings-section-heading">
+                            <div>
+                                <h3>Marketplace Settings</h3>
+                                <p>Manage product and service listing preferences.</p>
+                            </div>
+                        </div>
+
+                        <form id="marketplaceSettingsForm">
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Product Listings</h4>
+                                    <p>Allow businesses and suppliers to list products.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="allowProductListings"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Service Listings</h4>
+                                    <p>Allow service providers to publish services.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="allowServiceListings"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Require Listing Approval</h4>
+                                    <p>Require administrator approval before publication.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="requireListingApproval"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="defaultCurrency">Default Currency</label>
+
+                                <select id="defaultCurrency">
+                                    <option value="MWK">Malawian Kwacha (MWK)</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="dashboard-button">
+                                Save Marketplace Settings
+                            </button>
+
+                            <p class="settings-feedback"
+                                id="marketplaceSettingsMessage"></p>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- COMMUNICATION SETTINGS -->
+                    <section class="dashboard-panel settings-panel"
+                        id="communicationSettings">
+
+                        <div class="settings-section-heading">
+                            <div>
+                                <h3>Communication Settings</h3>
+                                <p>Manage platform notification preferences.</p>
+                            </div>
+                        </div>
+
+                        <form id="communicationSettingsForm">
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Email Notifications</h4>
+                                    <p>Enable platform email notifications.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="emailNotifications"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Order Notifications</h4>
+                                    <p>Notify users about order updates.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="orderNotifications"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Enquiry Notifications</h4>
+                                    <p>Notify businesses about new enquiries.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="enquiryNotifications"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+                            <button type="submit" class="dashboard-button">
+                                Save Communication Settings
+                            </button>
+
+                            <p class="settings-feedback"
+                                id="communicationSettingsMessage"></p>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- SECURITY SETTINGS -->
+                    <section class="dashboard-panel settings-panel"
+                        id="securitySettings">
+
+                        <div class="settings-section-heading">
+                            <div>
+                                <h3>Security Settings</h3>
+                                <p>Configure account and platform security preferences.</p>
+                            </div>
+                        </div>
+
+                        <form id="securitySettingsForm">
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Two-Factor Authentication</h4>
+                                    <p>Require an additional authentication step for administrators.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="twoFactorAuthentication">
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Login Activity Monitoring</h4>
+                                    <p>Monitor and record account login activity.</p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="loginMonitoring"
+                                        checked>
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="sessionTimeout">Session Timeout</label>
+
+                                <select id="sessionTimeout">
+                                    <option value="15">15 minutes</option>
+                                    <option value="30" selected>30 minutes</option>
+                                    <option value="60">60 minutes</option>
+                                    <option value="120">120 minutes</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="dashboard-button">
+                                Save Security Settings
+                            </button>
+
+                            <p class="settings-feedback"
+                                id="securitySettingsMessage"></p>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- MAINTENANCE SETTINGS -->
+                    <section class="dashboard-panel settings-panel"
+                        id="maintenanceSettings">
+
+                        <div class="settings-section-heading">
+                            <div>
+                                <h3>Maintenance Settings</h3>
+                                <p>Manage platform availability and maintenance mode.</p>
+                            </div>
+                        </div>
+
+                        <form id="maintenanceSettingsForm">
+
+                            <div class="settings-option">
+
+                                <div>
+                                    <h4>Maintenance Mode</h4>
+                                    <p>
+                                        Temporarily restrict public platform access
+                                        during maintenance.
+                                    </p>
+                                </div>
+
+                                <label class="settings-switch">
+                                    <input type="checkbox"
+                                        id="maintenanceMode">
+                                    <span class="switch-slider"></span>
+                                </label>
+
+                            </div>
+
+                            <div class="form-group">
+                                <label for="maintenanceMessage">
+                                    Maintenance Message
+                                </label>
+
+                                <textarea id="maintenanceMessage"
+                                    rows="3"
+                                    placeholder="Enter the message visitors should see during maintenance"></textarea>
+                            </div>
+
+                            <button type="submit" class="dashboard-button">
+                                Save Maintenance Settings
+                            </button>
+
+                            <p class="settings-feedback"
+                                id="maintenanceSettingsMessage"></p>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- SYSTEM INFORMATION -->
+                    <section class="dashboard-panel settings-panel">
+
+                        <div class="settings-section-heading">
+                            <div>
+                                <h3>System Information</h3>
+                                <p>Basic information about the current platform.</p>
+                            </div>
+                        </div>
+
+                        <div class="system-information-grid">
+
+                            <div>
+                                <span>Platform</span>
+                                <strong>BizLink Malawi</strong>
+                            </div>
+
+                            <div>
+                                <span>Environment</span>
+                                <strong>Development</strong>
+                            </div>
+
+                            <div>
+                                <span>Database Status</span>
+                                <strong class="system-status">Not Connected</strong>
+                            </div>
+
+                            <div>
+                                <span>Payment Integration</span>
+                                <strong>Not Configured</strong>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+                <p>
+                    &copy; <span class="current-year"></span>
+                    BizLink Malawi. All rights reserved.
+                </p>
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
